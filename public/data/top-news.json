@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:10:16.079Z",
+  "updatedAt": "2026-12-01T15:07:30.362Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -12,21 +12,140 @@
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
       "feedSource": "Hacker News",
       "source": "openai.com",
-      "score": 1.0288,
+      "score": 0.9844,
       "publishedAt": "2026-11-30T18:49:06.000Z",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "tags": [
         "LLM",
         "Safety"
       ],
-      "engagementScore": 67
+      "engagementScore": 288
+    },
+    {
+      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+      "url": "https://arxiv.org/abs/2611.38066",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38066v1 Announce Type: new \nAbstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and image-level or OCR-based aggreg",
+      "tags": [
+        "Research",
+        "Vision",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "url": "https://arxiv.org/abs/2611.38092",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38092v1 Announce Type: new \nAbstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to real-vulnerability reproduction on CyberGym: 300 episod",
+      "tags": [
+        "Agents",
+        "Research",
+        "Dev Tools",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+      "url": "https://arxiv.org/abs/2611.38105",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38105v1 Announce Type: new \nAbstract: LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a collection of independent pairwise comparisons: under the Plackett-Luce model, candidates are select",
+      "tags": [
+        "LLM",
+        "Research",
+        "Vision",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "url": "https://arxiv.org/abs/2611.38107",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38107v1 Announce Type: new \nAbstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors",
+      "tags": [
+        "Research",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+      "url": "https://arxiv.org/abs/2611.38108",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38108v1 Announce Type: new \nAbstract: Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee task completion, while reference-call matching can reject valid alternative executions. We propose S",
+      "tags": [
+        "Agents",
+        "Research",
+        "Vision",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+      "url": "https://arxiv.org/abs/2611.38183",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38183v1 Announce Type: new \nAbstract: Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other archite",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+      "url": "https://arxiv.org/abs/2611.38190",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38190v1 Announce Type: new \nAbstract: Passage-deletion effects and interactions in retrieval-augmented generation (RAG) can differ across language-model readers, making direct transfer of evidence-use explanations unreliable. We formulate transfer as selective verification of intervention",
+      "tags": [
+        "LLM",
+        "Research",
+        "RAG"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+      "url": "https://arxiv.org/abs/2611.38195",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8433,
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "summary": "arXiv:2611.38195v1 Announce Type: new \nAbstract: Latent world models plan in a compact latent space by predicting the outcomes of actions. However, these planners typically judge a plan by one deterministic rollout and its latent distance to the goal. When the environment is stochastic and some outc",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.9341,
+      "score": 0.8104,
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "tags": [
@@ -40,7 +159,7 @@
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8757,
+      "score": 0.7521,
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "tags": [
@@ -54,7 +173,7 @@
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8757,
+      "score": 0.7521,
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "tags": [
@@ -67,7 +186,7 @@
       "url": "https://arxiv.org/abs/2611.33896",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.8168,
+      "score": 0.7018,
       "publishedAt": "2026-11-30T01:08:47.000Z",
       "summary": "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative decoding, taking shallow loops as fast drafters and deep loops as verifiers, which is eff",
       "tags": [
@@ -75,86 +194,42 @@
         "Dev Tools",
         "ML Infra"
       ],
-      "engagementScore": 128
+      "engagementScore": 129
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.6884,
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "summary": "A Blog post by Hugging Face on Hugging Face",
+      "tags": [
+        "Open Source"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
       "url": "https://arxiv.org/abs/2611.27425",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.7972,
+      "score": 0.6822,
       "publishedAt": "2026-11-29T17:12:02.000Z",
       "summary": "",
       "tags": [
         "Dev Tools"
       ],
-      "engagementScore": 253
+      "engagementScore": 255
     },
     {
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35062v1 Announce Type: new \nAbstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requi",
-      "tags": [
-        "Agents",
-        "Research",
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-      "url": "https://arxiv.org/abs/2611.35069",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period",
-      "tags": [
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35150v1 Announce Type: new \nAbstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, ind",
-      "tags": [
-        "LLM",
-        "Agents",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the p",
-      "tags": [
-        "Agents",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfac",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6745,
+      "publishedAt": "2026-12-01T13:10:00.000Z",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
       "tags": [
         "LLM",
         "Research"
@@ -162,40 +237,40 @@
       "engagementScore": 0
     },
     {
-      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-      "url": "https://arxiv.org/abs/2611.35160",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35160v1 Announce Type: new \nAbstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasti",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6735,
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
       "tags": [
-        "Research"
+        "Agents",
+        "Dev Tools"
       ],
       "engagementScore": 0
     },
     {
-      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35183v1 Announce Type: new \nAbstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables a",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6677,
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
       "tags": [
-        "LLM",
-        "Research"
+        "Agents"
       ],
       "engagementScore": 0
     },
     {
-      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.7954,
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "summary": "arXiv:2611.35187v1 Announce Type: new \nAbstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an interna",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6585,
+      "publishedAt": "2026-12-01T10:25:16.000Z",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
       "tags": [
         "LLM",
         "Research"
@@ -207,7 +282,7 @@
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7579,
+      "score": 0.6508,
       "publishedAt": "2026-11-30T16:17:39.000Z",
       "summary": "",
       "tags": [
@@ -220,7 +295,7 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7508,
+      "score": 0.6437,
       "publishedAt": "2026-11-30T15:10:01.000Z",
       "summary": "",
       "tags": [
@@ -234,7 +309,7 @@
       "url": "https://huggingface.co/blog/nvidia/autofa",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.743,
+      "score": 0.6359,
       "publishedAt": "2026-11-30T13:56:10.000Z",
       "summary": "A Blog post by NVIDIA on Hugging Face",
       "tags": [
@@ -247,7 +322,7 @@
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7262,
+      "score": 0.6191,
       "publishedAt": "2026-11-30T11:16:32.000Z",
       "summary": "",
       "tags": [
@@ -260,24 +335,116 @@
       "url": "https://arxiv.org/abs/2609.37693",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.726,
+      "score": 0.6108,
       "publishedAt": "2026-11-29T06:58:25.000Z",
       "summary": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose the choice of a scheme as a combinatorial program that minimizes the number of low-precision GEMMs.",
       "tags": [
         "AI"
       ],
-      "engagementScore": 245
+      "engagementScore": 246
+    },
+    {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5837,
+      "publishedAt": "2026-12-01T14:55:32.000Z",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5787,
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.567,
+      "publishedAt": "2026-12-01T11:48:41.000Z",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "If You Only Read One Book About Shitty Men, Make It This",
+      "url": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5654,
+      "publishedAt": "2026-12-01T11:30:00.000Z",
+      "summary": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6634,
+      "score": 0.5645,
       "publishedAt": "2026-11-30T18:19:07.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most",
       "tags": [
         "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5627,
+      "publishedAt": "2026-12-01T11:00:00.000Z",
+      "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5627,
+      "publishedAt": "2026-12-01T11:00:00.000Z",
+      "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+      "tags": [
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.56,
+      "publishedAt": "2026-12-01T10:30:00.000Z",
+      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+      "tags": [
+        "Dev Tools",
+        "Industry"
       ],
       "engagementScore": 0
     },
@@ -286,7 +453,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6557,
+      "score": 0.5568,
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\"&gt;Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "tags": [
@@ -299,11 +466,11 @@
       "engagementScore": 0
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "title": "Here��s what you need to know about AI’s potential threat to encryption",
       "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6538,
+      "score": 0.5549,
       "publishedAt": "2026-11-30T16:40:30.000Z",
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
       "tags": [
@@ -312,11 +479,37 @@
       "engagementScore": 0
     },
     {
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.552,
+      "publishedAt": "2026-12-01T09:00:00.000Z",
+      "summary": "The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "feedSource": "Hacker News",
+      "source": "research.google",
+      "score": 0.5506,
+      "publishedAt": "2026-11-27T23:06:29.000Z",
+      "summary": "",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 630
+    },
+    {
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6441,
+      "score": 0.5452,
       "publishedAt": "2026-11-30T15:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\"&gt;Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "tags": [
@@ -328,11 +521,37 @@
       "engagementScore": 0
     },
     {
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "url": "https://www.wired.com/story/uber-eats-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.536,
+      "publishedAt": "2026-12-01T06:00:00.000Z",
+      "summary": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Columbia Promo Codes: 15% Off | December 2026",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.536,
+      "publishedAt": "2026-12-01T06:00:00.000Z",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "The Download: AI’s prediction revolution and Starlink&#8217;s Iran controversy",
       "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6334,
+      "score": 0.5345,
       "publishedAt": "2026-11-30T13:10:00.000Z",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out Decembe",
       "tags": [
@@ -345,7 +564,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6324,
+      "score": 0.5335,
       "publishedAt": "2026-11-30T13:00:00.000Z",
       "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
       "tags": [
@@ -356,252 +575,31 @@
       "engagementScore": 0
     },
     {
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.6149,
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
-      "url": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5842,
-      "publishedAt": "2026-11-30T22:04:09.000Z",
-      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Cyber Monday.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers",
-      "url": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.582,
-      "publishedAt": "2026-11-30T21:38:56.000Z",
-      "summary": "From a brand-new metallic Kindle to Alexa-powered smart speakers, these are the Amazon device Cyber Monday sales you won’t want to miss.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
-      "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5809,
-      "publishedAt": "2026-11-30T21:27:32.000Z",
-      "summary": "I know you said you were done shopping, but hear me out.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
-      "url": "https://www.wired.com/gallery/best-standing-desks/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5799,
-      "publishedAt": "2026-11-30T21:15:50.000Z",
-      "summary": "WIRED reviewers have been working at these standing desks for years to find the best options for your home office.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Cyber Monday Mattress Deals: Get Up to 55% Off (2026)",
-      "url": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5787,
-      "publishedAt": "2026-11-30T21:02:11.000Z",
-      "summary": "I’ve found great deals on our favorite WIRED-tested mattresses and sleep accessories.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5762,
-      "publishedAt": "2026-11-30T20:34:30.000Z",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI t",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5761,
-      "publishedAt": "2026-11-30T20:32:52.000Z",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-      "url": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5724,
-      "publishedAt": "2026-11-30T19:51:31.000Z",
-      "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
-      "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5705,
-      "publishedAt": "2026-11-30T19:30:00.000Z",
-      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5691,
-      "publishedAt": "2026-11-30T19:14:07.000Z",
-      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition,",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-      "url": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5675,
-      "publishedAt": "2026-11-30T18:56:34.000Z",
-      "summary": "Bag some gifts for your kids or unleash your inner child with the best Cyber Monday toy deals on Lego, STEM toys, and board games.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
       "feedSource": "Hacker News",
-      "source": "research.google",
-      "score": 0.557,
-      "publishedAt": "2026-11-27T23:06:29.000Z",
-      "summary": "Think of a traditional deep learning model like a giant game of “Telephone”: data passes through layer after layer, with each layer changing the information slightly. If a network has dozens or hundreds of layers, the original learning signal can become severely degraded or lost by the time it reach",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 630
-    },
-    {
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "feedSource": "Hacker News",
-      "source": "reddit.com",
-      "score": 0.5516,
-      "publishedAt": "2026-11-30T12:09:28.000Z",
-      "summary": "",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 1008
-    },
-    {
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5478,
-      "publishedAt": "2026-11-30T15:15:41.000Z",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can in",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.547,
-      "publishedAt": "2026-11-30T15:06:45.000Z",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Offic",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "feedSource": "Hacker News",
-      "source": "github.com",
-      "score": 0.541,
-      "publishedAt": "2026-11-30T12:24:47.000Z",
-      "summary": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
-      "tags": [
-        "Open Source"
-      ],
-      "engagementScore": 726
-    },
-    {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.537,
-      "publishedAt": "2026-11-30T13:14:30.000Z",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to suppor",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "feedSource": "Hacker News",
-      "source": "twitter.com",
-      "score": 0.5364,
-      "publishedAt": "2026-11-30T15:41:36.000Z",
-      "summary": "“Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings”",
+      "source": "hetzner.com",
+      "score": 0.5326,
+      "publishedAt": "2026-12-01T08:51:47.000Z",
+      "summary": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
       "tags": [
         "LLM",
-        "Research"
+        "Dev Tools"
       ],
-      "engagementScore": 412
+      "engagementScore": 360
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "feedSource": "Hacker News",
+      "source": "lkml.iu.edu",
+      "score": 0.5202,
+      "publishedAt": "2026-12-01T12:13:00.000Z",
+      "summary": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 163
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -673,17 +671,30 @@
       "engagementScore": 0
     },
     {
-      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4811,
-      "publishedAt": "2026-11-30T20:00:35.000Z",
-      "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "feedSource": "Hacker News",
+      "source": "cirg.org",
+      "score": 0.5102,
+      "publishedAt": "2026-11-30T22:55:32.000Z",
+      "summary": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
       "tags": [
-        "Agents",
-        "Dev Tools",
-        "Industry"
+        "LLM",
+        "Research"
+      ],
+      "engagementScore": 736
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5063,
+      "publishedAt": "2026-12-01T00:27:32.000Z",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, w",
+      "tags": [
+        "LLM",
+        "Research"
       ],
       "engagementScore": 0
     }
