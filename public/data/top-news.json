@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:53:33.025Z",
+  "updatedAt": "2026-12-08T04:05:31.405Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,26 +8,37 @@
   ],
   "items": [
     {
+      "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.8929,
+      "publishedAt": "2026-12-07T16:26:54.000Z",
+      "summary": "Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits). Their addresses enable ad fraud, credential stuffing, large-scale scraping, and other abuse. Prior work studied these providers from the",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 163
+    },
+    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "feedSource": "Hacker News",
       "source": "anthropic.com",
-      "score": 0.8942,
+      "score": 0.7839,
       "publishedAt": "2026-12-05T17:22:31.000Z",
-      "summary": "Anthropic is an AI safety and research company that’s working to build reliable, interpretable, and steerable AI systems.",
+      "summary": "",
       "tags": [
-        "LLM",
-        "Research",
-        "Safety"
+        "LLM"
       ],
-      "engagementScore": 1235
+      "engagementScore": 1249
     },
     {
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
       "url": "https://arxiv.org/abs/2612.06323",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg",
       "tags": [
@@ -44,7 +55,7 @@
       "url": "https://arxiv.org/abs/2612.06327",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation",
       "tags": [
@@ -59,7 +70,7 @@
       "url": "https://arxiv.org/abs/2612.06334",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows",
       "tags": [
@@ -73,7 +84,7 @@
       "url": "https://arxiv.org/abs/2612.06341",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an",
       "tags": [
@@ -88,7 +99,7 @@
       "url": "https://arxiv.org/abs/2612.06345",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of obse",
       "tags": [
@@ -101,7 +112,7 @@
       "url": "https://arxiv.org/abs/2612.06351",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect",
       "tags": [
@@ -116,7 +127,7 @@
       "url": "https://arxiv.org/abs/2612.06375",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associa",
       "tags": [
@@ -131,7 +142,7 @@
       "url": "https://arxiv.org/abs/2612.06379",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8585,
+      "score": 0.7551,
       "publishedAt": "2026-12-07T05:00:00.000Z",
       "summary": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does",
       "tags": [
@@ -140,37 +151,66 @@
       "engagementScore": 0
     },
     {
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "url": "https://arxiv.org/abs/2612.03914",
-      "feedSource": "Hacker News",
-      "source": "arxiv.org",
-      "score": 0.6985,
-      "publishedAt": "2026-12-06T20:07:32.000Z",
-      "summary": "",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 7
-    },
-    {
-      "title": "Timekeeping at Akhet Khufu, as Shown by the Diary of Merer",
-      "url": "https://arxiv.org/abs/2411.08061",
-      "feedSource": "Hacker News",
-      "source": "arxiv.org",
-      "score": 0.6963,
-      "publishedAt": "2026-12-06T20:57:07.000Z",
-      "summary": "",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6298,
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
       "tags": [
         "AI"
       ],
-      "engagementScore": 6
+      "engagementScore": 0
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "feedSource": "Google AI",
+      "source": "blog.google",
+      "score": 0.627,
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\"&gt;Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "tags": [
+        "RAG",
+        "Vision",
+        "Dev Tools",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.6175,
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "tags": [
+        "Open Source"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Download: OpenAI&#8217;s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.5988,
+      "publishedAt": "2026-12-07T13:10:00.000Z",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6769,
+      "score": 0.5883,
       "publishedAt": "2026-12-07T11:21:08.000Z",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
       "tags": [
@@ -179,11 +219,50 @@
       "engagementScore": 0
     },
     {
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+      "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5642,
+      "publishedAt": "2026-12-08T00:15:08.000Z",
+      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+      "tags": [
+        "Open Source"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
+      "url": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5523,
+      "publishedAt": "2026-12-07T22:01:05.000Z",
+      "summary": "My goldendoodle Howie is seldom excited about food. The Farmer’s Dog changed that.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
+      "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5514,
+      "publishedAt": "2026-12-07T21:50:54.000Z",
+      "summary": "Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”",
+      "tags": [
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.659,
+      "score": 0.5482,
       "publishedAt": "2026-12-05T09:00:00.000Z",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "tags": [
@@ -192,132 +271,27 @@
       "engagementScore": 0
     },
     {
-      "title": "All-Attention Transformer",
-      "url": "https://arxiv.org/abs/1907.01470",
-      "feedSource": "Hacker News",
-      "source": "arxiv.org",
-      "score": 0.6398,
-      "publishedAt": "2026-12-05T20:52:00.000Z",
-      "summary": "Transformer networks have lead to important progress in language modeling and machine translation. These models include two consecutive modules, a feed-forward layer and a self-attention layer. The latter allows the network to capture long term dependencies and are often regarded as the key ingredie",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 50
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "feedSource": "Hacker News",
-      "source": "anthropic.com",
-      "score": 0.6319,
-      "publishedAt": "2026-12-04T19:32:35.000Z",
-      "summary": "",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 185
-    },
-    {
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "feedSource": "Hacker News",
-      "source": "blog.google",
-      "score": 0.5999,
-      "publishedAt": "2026-12-06T17:08:35.000Z",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5452,
+      "publishedAt": "2026-12-07T20:41:43.000Z",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills",
       "tags": [
         "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 98
-    },
-    {
-      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
-      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.58,
-      "publishedAt": "2026-12-07T12:00:00.000Z",
-      "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
-      "tags": [
-        "Safety",
-        "Industry"
+        "Agents"
       ],
       "engagementScore": 0
     },
     {
-      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+      "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5773,
-      "publishedAt": "2026-12-07T11:30:00.000Z",
-      "summary": "A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
-      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5773,
-      "publishedAt": "2026-12-07T11:30:00.000Z",
-      "summary": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Best Portable CD Players (2026)",
-      "url": "https://www.wired.com/story/best-portable-cd-player/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5746,
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "summary": "Because it’s never been a better time to go analog.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
-      "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5746,
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "summary": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
-      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5746,
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
-      "url": "https://www.wired.com/story/the-best-organic-mattresses/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5727,
-      "publishedAt": "2026-12-07T10:38:00.000Z",
-      "summary": "These natural, organic mattresses are eco-friendly alternatives to conventional models and just as comfortable.",
+      "score": 0.5397,
+      "publishedAt": "2026-12-07T19:39:53.000Z",
+      "summary": "The DOJ kept the full details of its deal with TikTok under wraps—even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.",
       "tags": [
         "AI"
       ],
@@ -328,26 +302,13 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.535,
+      "score": 0.5124,
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "tags": [
         "LLM"
       ],
       "engagementScore": 0
-    },
-    {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "feedSource": "Hacker News",
-      "source": "math.ias.edu",
-      "score": 0.5163,
-      "publishedAt": "2026-12-07T01:58:58.000Z",
-      "summary": "(Posted December 6, 2026. Last updated December 6, 2026.)",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 429
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -430,24 +391,226 @@
       "engagementScore": 0
     },
     {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "feedSource": "Hacker News",
+      "source": "blog.google",
+      "score": 0.5117,
+      "publishedAt": "2026-12-06T17:08:35.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 99
+    },
+    {
+      "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "feedSource": "Hacker News",
+      "source": "techcrunch.com",
+      "score": 0.5094,
+      "publishedAt": "2026-12-08T00:01:26.000Z",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 13
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5087,
+      "publishedAt": "2026-12-07T13:52:25.000Z",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self",
+      "tags": [
+        "Dev Tools",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "feedSource": "Hacker News",
+      "source": "twitter.com",
+      "score": 0.5055,
+      "publishedAt": "2026-12-07T23:34:06.000Z",
+      "summary": "",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 135
+    },
+    {
+      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4987,
+      "publishedAt": "2026-12-07T12:00:00.000Z",
+      "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
+      "tags": [
+        "Safety",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "feedSource": "Hacker News",
+      "source": "teamviewer.com",
+      "score": 0.4968,
+      "publishedAt": "2026-12-07T11:35:17.000Z",
+      "summary": "Teamviewer demo site showcasing component examples",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 530
+    },
+    {
+      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.496,
+      "publishedAt": "2026-12-07T11:30:00.000Z",
+      "summary": "A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+      "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.496,
+      "publishedAt": "2026-12-07T11:30:00.000Z",
+      "summary": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4933,
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
       "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
       "feedSource": "Hacker News",
       "source": "jakobmaier.at",
-      "score": 0.5078,
+      "score": 0.4923,
       "publishedAt": "2026-12-07T10:46:20.000Z",
       "summary": "Building an off-grid LoRa link between an alpine hut and my parents’ house using an ESP32 and EBYTE E32.",
       "tags": [
         "AI"
       ],
-      "engagementScore": 104
+      "engagementScore": 522
+    },
+    {
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "feedSource": "Hacker News",
+      "source": "obdev.at",
+      "score": 0.4894,
+      "publishedAt": "2026-12-07T16:35:15.000Z",
+      "summary": "Protects your privacy and prevents your private data from being sent out to the Internet without your knowledge.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 221
+    },
+    {
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4555,
+      "publishedAt": "2026-12-07T20:39:38.000Z",
+      "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though.\nThe article",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4455,
+      "publishedAt": "2026-12-07T18:36:06.000Z",
+      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray &#038; Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI's role in layoffs bec",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Cohere&#039;s Transcribe 2 tops open-weight speech recognition benchmarks",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4453,
+      "publishedAt": "2026-12-07T18:34:50.000Z",
+      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR).\nThe article Cohere&#039;s Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder.",
+      "tags": [
+        "Open Source",
+        "Dev Tools",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Anthropic CEO Amodei says an investor used &quot;mafia-style threats&quot; to fight state safety rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4336,
+      "publishedAt": "2026-12-07T16:09:36.000Z",
+      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates.\nThe article A",
+      "tags": [
+        "LLM",
+        "Safety",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they&#039;ll face lawsuits if they can&#039;t keep their models in check",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.431,
+      "publishedAt": "2026-12-07T15:37:59.000Z",
+      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens",
+      "tags": [
+        "Agents"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
       "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4876,
+      "score": 0.4137,
       "publishedAt": "2026-12-07T12:04:44.000Z",
       "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help ma",
       "tags": [
@@ -460,7 +623,7 @@
       "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4849,
+      "score": 0.411,
       "publishedAt": "2026-12-07T11:30:28.000Z",
       "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner wit",
       "tags": [
@@ -469,11 +632,24 @@
       "engagementScore": 0
     },
     {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.4089,
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m",
+      "tags": [
+        "Agents"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "US intelligence wants new limits on AI research that could one day help crack the internet&#039;s encryption",
       "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4757,
+      "score": 0.4018,
       "publishedAt": "2026-12-07T09:37:20.000Z",
       "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and",
       "tags": [
@@ -488,7 +664,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.4749,
+      "score": 0.3936,
       "publishedAt": "2026-12-06T16:21:15.000Z",
       "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th",
       "tags": [
@@ -497,191 +673,15 @@
       "engagementScore": 0
     },
     {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4516,
-      "publishedAt": "2026-12-06T12:00:00.000Z",
-      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Why you shouldn&#039;t blindly trust AI predictions from Silicon Valley",
-      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3977,
-      "publishedAt": "2026-12-06T17:34:57.000Z",
-      "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3812,
-      "publishedAt": "2026-12-05T22:49:05.000Z",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Less news coverage pushed Claude users to seek more voting guidance",
-      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3804,
-      "publishedAt": "2026-12-06T14:01:43.000Z",
-      "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote.\nThe article Less news",
-      "tags": [
-        "LLM",
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Clay Mathematics Institute calls the Riemann proof &quot;a moment of enormous historic significance&quot; but won&#039;t pay until humans understand it",
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3755,
-      "publishedAt": "2026-12-06T13:00:23.000Z",
-      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review proc",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Pangram&#039;s own CEO says people trust the AI detector more than they should",
-      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3693,
-      "publishedAt": "2026-12-06T11:44:43.000Z",
-      "summary": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI.\nThe arti",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI models may be building Plato&#039;s vision of one shared factual world",
-      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3666,
-      "publishedAt": "2026-12-06T11:10:17.000Z",
-      "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all",
-      "tags": [
-        "LLM",
-        "Research",
-        "Vision",
-        "ML Infra"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3654,
-      "publishedAt": "2026-12-05T19:52:40.000Z",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
-      "tags": [
-        "LLM",
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.3566,
+      "score": 0.3401,
       "publishedAt": "2026-12-04T15:30:06.000Z",
-      "summary": "",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
       "tags": [
         "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-03T15:55:32.000Z",
-      "summary": "",
-      "tags": [
-        "LLM",
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-03T05:01:31.000Z",
-      "summary": "",
-      "tags": [
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-02T15:06:47.000Z",
-      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
-      "tags": [
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "",
-      "tags": [
-        "Dev Tools"
       ],
       "engagementScore": 0
     }
