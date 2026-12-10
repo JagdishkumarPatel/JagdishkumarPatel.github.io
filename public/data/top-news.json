@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:16:11.564Z",
+  "updatedAt": "2026-12-10T09:15:52.107Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,11 +8,40 @@
   ],
   "items": [
     {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "feedSource": "Hacker News",
+      "source": "openai.com",
+      "score": 1.0332,
+      "publishedAt": "2026-12-09T21:02:22.000Z",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "tags": [
+        "LLM",
+        "Research",
+        "Dev Tools"
+      ],
+      "engagementScore": 239
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.9261,
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "tags": [
+        "LLM",
+        "Safety"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 1.0062,
+      "score": 0.9115,
       "publishedAt": "2026-12-09T16:00:00.000Z",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "tags": [
@@ -23,24 +52,168 @@
       "engagementScore": 0
     },
     {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13797v1 Announce Type: new \nAbstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Mois",
+      "tags": [
+        "Research",
+        "Dev Tools",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13798v1 Announce Type: new \nAbstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computatio",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13814v1 Announce Type: new \nAbstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniq",
+      "tags": [
+        "Research",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13878v1 Announce Type: new \nAbstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13894v1 Announce Type: new \nAbstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human ove",
+      "tags": [
+        "Agents",
+        "Research",
+        "Safety",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13901v1 Announce Type: new \nAbstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response qual",
+      "tags": [
+        "LLM",
+        "Research",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13924v1 Announce Type: new \nAbstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the co",
+      "tags": [
+        "Agents",
+        "Research",
+        "Open Source",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8832,
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "arXiv:2612.13959v1 Announce Type: new \nAbstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and",
+      "tags": [
+        "Research",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.8605,
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "tags": [
+        "LLM",
+        "Research",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "feedSource": "Hacker News",
+      "source": "alignment.anthropic.com",
+      "score": 0.8593,
+      "publishedAt": "2026-12-09T22:28:51.000Z",
+      "summary": "",
+      "tags": [
+        "Safety"
+      ],
+      "engagementScore": 8
+    },
+    {
       "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
       "url": "https://arxiv.org/abs/2612.13694",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.8918,
+      "score": 0.8316,
       "publishedAt": "2026-12-09T12:34:13.000Z",
       "summary": "Shor’s algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit pr",
       "tags": [
         "AI"
       ],
-      "engagementScore": 94
+      "engagementScore": 164
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8458,
+      "score": 0.7511,
       "publishedAt": "2026-12-08T18:00:00.000Z",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "tags": [
@@ -51,137 +224,11 @@
       "engagementScore": 0
     },
     {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, a",
-      "tags": [
-        "LLM",
-        "Research",
-        "Safety",
-        "ML Infra"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud",
-      "tags": [
-        "LLM",
-        "Agents",
-        "Research",
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&amp;M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operation",
-      "tags": [
-        "Agents",
-        "Research",
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11771v1 Announce Type: new \nAbstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary pro",
-      "tags": [
-        "LLM",
-        "Agents",
-        "Research",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model t",
-      "tags": [
-        "LLM",
-        "Research",
-        "Vision",
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11826v1 Announce Type: new \nAbstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic",
-      "tags": [
-        "LLM",
-        "Agents",
-        "Research",
-        "Safety",
-        "ML Infra"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11856v1 Announce Type: new \nAbstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through seq",
-      "tags": [
-        "Agents",
-        "Research",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "url": "https://arxiv.org/abs/2612.11870",
-      "feedSource": "arXiv",
-      "source": "arxiv.org",
-      "score": 0.8083,
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "summary": "arXiv:2612.11870v1 Announce Type: new \nAbstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-a",
-      "tags": [
-        "LLM",
-        "Agents",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7886,
+      "score": 0.7065,
       "publishedAt": "2026-12-09T19:14:53.000Z",
       "summary": "",
       "tags": [
@@ -194,40 +241,11 @@
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7749,
+      "score": 0.6928,
       "publishedAt": "2026-12-09T17:04:49.000Z",
       "summary": "",
       "tags": [
         "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.7729,
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "tags": [
-        "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.751,
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "tags": [
-        "LLM",
-        "Dev Tools",
-        "Industry"
       ],
       "engagementScore": 0
     },
@@ -245,38 +263,81 @@
       "engagementScore": 1260
     },
     {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.6782,
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.6563,
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "tags": [
+        "LLM",
+        "Dev Tools",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "feedSource": "Hacker News",
+      "source": "blog.google",
+      "score": 0.6464,
+      "publishedAt": "2026-12-09T22:38:06.000Z",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "tags": [
+        "LLM",
+        "Agents",
+        "Dev Tools"
+      ],
+      "engagementScore": 84
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.6201,
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "tags": [
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "feedSource": "Hacker News",
       "source": "blog.google",
-      "score": 0.6677,
+      "score": 0.5927,
       "publishedAt": "2026-12-08T17:03:55.000Z",
       "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
       "tags": [
         "Vision"
       ],
-      "engagementScore": 1270
-    },
-    {
-      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.667,
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "Agents",
-        "Open Source"
-      ],
-      "engagementScore": 0
+      "engagementScore": 1295
     },
     {
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6668,
+      "score": 0.591,
       "publishedAt": "2026-12-09T17:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\"&gt;Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
       "tags": [
@@ -289,11 +350,25 @@
       "engagementScore": 0
     },
     {
+      "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.5849,
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "tags": [
+        "Agents",
+        "Open Source"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6546,
+      "score": 0.5788,
       "publishedAt": "2026-12-09T14:54:05.000Z",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
       "tags": [
@@ -304,11 +379,38 @@
       "engagementScore": 0
     },
     {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.578,
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "tags": [
+        "Vision",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.578,
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Fraud prevention as a catalyst for growth",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6515,
+      "score": 0.5757,
       "publishedAt": "2026-12-09T14:22:13.000Z",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
       "tags": [
@@ -321,7 +423,7 @@
       "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6445,
+      "score": 0.5687,
       "publishedAt": "2026-12-09T13:10:00.000Z",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and se",
       "tags": [
@@ -330,11 +432,89 @@
       "engagementScore": 0
     },
     {
+      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
+      "url": "https://www.wired.com/story/sams-club-coupon/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5673,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "Save on bulk groceries, household essentials, and electronics with a verified Sam's Club promo code or membership discount.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Naturepedic Promo Codes: Get 20% Off Plus Free Pillows",
+      "url": "https://www.wired.com/story/naturepedic-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5673,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "Shop the Naturepedic sale this December 2026.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Lovehoney Coupon Offers: 70% Off",
+      "url": "https://www.wired.com/story/lovehoney-discount-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5673,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "Save on Lovehoney, including bestselling toys, lingerie, and popular gift sets for date nights, self-care, and couples’ play.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Ruggable Discount Code: 30% Off Rugs | December 2026",
+      "url": "https://www.wired.com/story/ruggable-discount-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5673,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "Keep your floors pristine and your budget intact. Save up to 30% off machine-washable rugs, runners, mats, and pillows using Ruggable coupons plus our expert advice.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Factor Promo Code: 50% Off Off Meal Prep",
+      "url": "https://www.wired.com/story/factor-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5673,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "Make meal prep easier for any dietary need while enjoying great savings with our hand-picked Factor discount codes this December 2026.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Vivid Seats Promo Codes and Deals: Get 10% Off",
+      "url": "https://www.wired.com/story/vivid-seats-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5673,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "summary": "Whether you are heading to a sold-out concert or a championship game, use a Vivid Seats discount code to secure your seats for less this December 2026.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "url": "https://huggingface.co/blog/allenai/specter3",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.6424,
+      "score": 0.5602,
       "publishedAt": "2026-12-08T20:06:21.000Z",
       "summary": "",
       "tags": [
@@ -348,265 +528,39 @@
       "url": "https://arxiv.org/abs/2612.07426",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.6285,
+      "score": 0.5401,
       "publishedAt": "2026-12-07T16:26:54.000Z",
-      "summary": "Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits). Their addresses enable ad fraud, credential stuffing, large-scale scraping, and other abuse. Prior work studied these providers from the",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 195
-    },
-    {
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.582,
-      "publishedAt": "2026-12-09T19:45:00.000Z",
-      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-      "tags": [
-        "LLM",
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5744,
-      "publishedAt": "2026-12-09T18:20:18.000Z",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5703,
-      "publishedAt": "2026-12-09T17:34:17.000Z",
-      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-      "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5696,
-      "publishedAt": "2026-12-09T17:25:52.000Z",
-      "summary": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "feedSource": "Hacker News",
-      "source": "windowslatest.com",
-      "score": 0.5524,
-      "publishedAt": "2026-12-09T17:39:04.000Z",
-      "summary": "Microsoft Solitaire on Windows 11 still shows ads. Here’s exactly where I saw it, what Premium costs and what Xbox says it covers.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 382
-    },
-    {
-      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
-      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5514,
-      "publishedAt": "2026-12-09T14:02:25.000Z",
-      "summary": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "url": "https://www.wired.com/review/amazon-bee-eclipse/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5512,
-      "publishedAt": "2026-12-09T14:00:00.000Z",
-      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5459,
-      "publishedAt": "2026-12-09T13:00:00.000Z",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-      "tags": [
-        "RAG",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Best Motorola Phones, From Signature 27 to Razr (2026)",
-      "url": "https://www.wired.com/story/best-motorola-phones/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5419,
-      "publishedAt": "2026-12-09T12:15:00.000Z",
-      "summary": "Motorola phones may seem old-school, but they come in fun colors and run the gamut from flagship specs and flip phones to budget bargains.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
-      "url": "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5405,
-      "publishedAt": "2026-12-09T12:00:00.000Z",
-      "summary": "Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video game about his experience.",
-      "tags": [
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-      "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5405,
-      "publishedAt": "2026-12-09T12:00:00.000Z",
-      "summary": "Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.",
-      "tags": [
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "feedSource": "Hacker News",
-      "source": "weightspacelabs.ai",
-      "score": 0.5393,
-      "publishedAt": "2026-12-09T14:59:58.000Z",
-      "summary": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
-      "tags": [
-        "ML Infra"
-      ],
-      "engagementScore": 379
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5371,
-      "publishedAt": "2026-12-09T11:21:14.000Z",
-      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office o",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "feedSource": "Google AI",
-      "source": "blog.google",
-      "score": 0.5268,
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "tags": [
-        "RAG",
-        "Vision",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "feedSource": "Google AI",
-      "source": "blog.google",
-      "score": 0.5268,
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "tags": [
-        "LLM",
-        "RAG",
-        "Vision",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5268,
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Energy Systems for the Future",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5205,
-      "publishedAt": "2026-12-08T15:54:39.000Z",
       "summary": "",
       "tags": [
         "AI"
       ],
-      "engagementScore": 0
+      "engagementScore": 195
     },
     {
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "feedSource": "Hacker News",
-      "source": "bbc.com",
-      "score": 0.5169,
-      "publishedAt": "2026-12-09T17:06:21.000Z",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "source": "sarajacobs.house.gov",
+      "score": 0.5355,
+      "publishedAt": "2026-12-10T04:24:35.000Z",
+      "summary": "Sec. 1. Short title; table of contents. Sec. 2. Findings and purposes. Sec. 3. Definitions. Sec. 4. Scope of coverage. TITLE I—THE CENTER FOR AI STANDARDS AND INNOVATION Sec. 101. Establishment. Sec. 102. Director; personnel. Sec. 104. Interagency assistance and referral. Sec. 105.",
       "tags": [
-        "LLM"
+        "Research",
+        "RAG"
       ],
-      "engagementScore": 154
+      "engagementScore": 323
     },
     {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.5153,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5316,
+      "publishedAt": "2026-12-09T23:19:04.000Z",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43",
       "tags": [
-        "Open Source"
+        "LLM",
+        "Safety"
       ],
       "engagementScore": 0
     },
@@ -637,68 +591,112 @@
       "engagementScore": 0
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.5124,
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5049,
+      "publishedAt": "2026-12-09T18:20:18.000Z",
+      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
       "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5008,
+      "publishedAt": "2026-12-09T17:34:17.000Z",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4881,
+      "publishedAt": "2026-12-10T08:32:45.000Z",
+      "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Me",
+      "tags": [
+        "Research",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.4676,
+      "publishedAt": "2026-12-09T11:21:14.000Z",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office o",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "feedSource": "Google AI",
+      "source": "blog.google",
+      "score": 0.451,
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "tags": [
+        "RAG",
+        "Vision",
         "Dev Tools"
       ],
       "engagementScore": 0
     },
     {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.5124,
-      "publishedAt": "2026-12-03T12:00:00.000Z",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "tags": [
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
-      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "feedSource": "Hacker News",
-      "source": "msn.com",
-      "score": 0.5065,
-      "publishedAt": "2026-12-09T18:48:27.000Z",
-      "summary": "A bill that would jail people for up to five years for using privacy coins like Monero or crypto mixers has been proposed at France’s National Assembly. Supporters of the bill say that the crypto industry has become a hiding place for tax evaders and criminals. What would France’s new crypto bill do",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 92
-    },
-    {
-      "title": "The Download: The retro tech revival and AI&#8217;s communication problem",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5045,
-      "publishedAt": "2026-12-08T13:10:00.000Z",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4896,
-      "publishedAt": "2026-12-09T02:28:57.000Z",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gem",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "feedSource": "Google AI",
+      "source": "blog.google",
+      "score": 0.451,
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "tags": [
         "LLM",
-        "Agents"
+        "RAG",
+        "Vision",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.451,
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.4447,
+      "publishedAt": "2026-12-08T15:54:39.000Z",
+      "summary": "Explore the convergence of energy, climate, computing, and infrastructure and why those intersections matter for leaders preparing for a more resource-intensive and technologically interconnected world.",
+      "tags": [
+        "AI"
       ],
       "engagementScore": 0
     }
