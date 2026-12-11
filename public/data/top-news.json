@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:33:27.160Z",
+  "updatedAt": "2026-12-11T23:03:11.506Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,11 +8,51 @@
   ],
   "items": [
     {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "feedSource": "Hacker News",
+      "source": "openai.com",
+      "score": 1.1631,
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 877
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 1.0078,
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "feedSource": "Hacker News",
+      "source": "anthropic.com",
+      "score": 0.9836,
+      "publishedAt": "2026-12-11T09:13:04.000Z",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "tags": [
+        "Research",
+        "Safety"
+      ],
+      "engagementScore": 119
+    },
+    {
       "title": "Pretraining data can play a large role in misalignment",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "feedSource": "Hacker News",
       "source": "alignment.anthropic.com",
-      "score": 1.049,
+      "score": 0.9682,
       "publishedAt": "2026-12-11T01:42:06.000Z",
       "summary": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
       "tags": [
@@ -20,14 +60,68 @@
         "Dev Tools",
         "ML Infra"
       ],
-      "engagementScore": 104
+      "engagementScore": 246
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.9292,
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "summary": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due t",
+      "tags": [
+        "LLM",
+        "ML Infra"
+      ],
+      "engagementScore": 153
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.8693,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "tags": [
+        "LLM",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.8574,
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Recursive self-improvement and the pace of AI progress",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "feedSource": "Hacker News",
+      "source": "anthropic.com",
+      "score": 0.8123,
+      "publishedAt": "2026-12-10T23:47:16.000Z",
+      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 18
     },
     {
       "title": "Investing in San Francisco",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.9312,
+      "score": 0.8037,
       "publishedAt": "2026-12-10T15:00:00.000Z",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "tags": [
@@ -41,22 +135,9 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.9239,
+      "score": 0.7964,
       "publishedAt": "2026-12-10T14:00:00.000Z",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.9094,
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "tags": [
         "LLM"
       ],
@@ -67,7 +148,7 @@
       "url": "https://arxiv.org/abs/2612.15599",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15599v1 Announce Type: new \nAbstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemin",
       "tags": [
@@ -81,7 +162,7 @@
       "url": "https://arxiv.org/abs/2612.15625",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15625v1 Announce Type: new \nAbstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEB",
       "tags": [
@@ -94,7 +175,7 @@
       "url": "https://arxiv.org/abs/2612.15631",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
       "tags": [
@@ -109,7 +190,7 @@
       "url": "https://arxiv.org/abs/2612.15677",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15677v1 Announce Type: new \nAbstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these pro",
       "tags": [
@@ -122,7 +203,7 @@
       "url": "https://arxiv.org/abs/2612.15697",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15697v1 Announce Type: new \nAbstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncat",
       "tags": [
@@ -138,7 +219,7 @@
       "url": "https://arxiv.org/abs/2612.15820",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15820v1 Announce Type: new \nAbstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidiscipli",
       "tags": [
@@ -151,7 +232,7 @@
       "url": "https://arxiv.org/abs/2612.15841",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15841v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Exis",
       "tags": [
@@ -167,7 +248,7 @@
       "url": "https://arxiv.org/abs/2612.15861",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9084,
+      "score": 0.7894,
       "publishedAt": "2026-12-11T05:00:00.000Z",
       "summary": "arXiv:2612.15861v1 Announce Type: new \nAbstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual match",
       "tags": [
@@ -177,53 +258,24 @@
       "engagementScore": 0
     },
     {
-      "title": "Recursive self-improvement and the pace of AI progress",
-      "url": "https://www.anthropic.com/research/working-papers/2026-04",
-      "feedSource": "Hacker News",
-      "source": "anthropic.com",
-      "score": 0.8958,
-      "publishedAt": "2026-12-10T23:47:16.000Z",
-      "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 8
-    },
-    {
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "feedSource": "Hacker News",
-      "source": "anthropic.com",
-      "score": 0.8938,
-      "publishedAt": "2026-12-11T00:30:19.000Z",
-      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "tags": [
-        "Research",
-        "Safety"
-      ],
-      "engagementScore": 7
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "feedSource": "Hacker News",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8896,
-      "publishedAt": "2026-12-09T21:02:22.000Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "score": 0.7818,
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "tags": [
-        "LLM",
-        "Research",
-        "Dev Tools"
+        "LLM"
       ],
-      "engagementScore": 259
+      "engagementScore": 0
     },
     {
       "title": "Reconstructing molecular structures with AI",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8802,
+      "score": 0.7526,
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "tags": [
@@ -236,7 +288,7 @@
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "feedSource": "DeepMind",
       "source": "deepmind.google",
-      "score": 0.8275,
+      "score": 0.7084,
       "publishedAt": "2026-12-10T17:06:40.000Z",
       "summary": "",
       "tags": [
@@ -249,9 +301,22 @@
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "feedSource": "DeepMind",
       "source": "deepmind.google",
-      "score": 0.8063,
+      "score": 0.6872,
       "publishedAt": "2026-12-10T13:59:25.000Z",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6587,
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
       "tags": [
         "AI"
       ],
@@ -262,7 +327,7 @@
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.7781,
+      "score": 0.6505,
       "publishedAt": "2026-12-09T18:00:00.000Z",
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "tags": [
@@ -272,11 +337,37 @@
       "engagementScore": 0
     },
     {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.6494,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.6494,
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "tags": [
+        "Open Source"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.7635,
+      "score": 0.6359,
       "publishedAt": "2026-12-09T16:00:00.000Z",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "tags": [
@@ -287,11 +378,24 @@
       "engagementScore": 0
     },
     {
+      "title": "The Download: AI&#8217;s IVF gamble and Nvidia&#8217;s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6282,
+      "publishedAt": "2026-12-11T13:10:00.000Z",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7299,
+      "score": 0.6194,
       "publishedAt": "2026-12-10T19:15:09.000Z",
       "summary": "A Blog post by NVIDIA on Hugging Face",
       "tags": [
@@ -300,26 +404,11 @@
       "engagementScore": 0
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.7125,
-      "publishedAt": "2026-12-09T09:00:00.000Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "tags": [
-        "LLM",
-        "Research",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Gemini Transcribe 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "feedSource": "Hacker News",
       "source": "blog.google",
-      "score": 0.7114,
+      "score": 0.6186,
       "publishedAt": "2026-12-10T17:17:34.000Z",
       "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
       "tags": [
@@ -327,14 +416,40 @@
         "Agents",
         "Safety"
       ],
-      "engagementScore": 467
+      "engagementScore": 578
+    },
+    {
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6098,
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrou",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6098,
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7037,
+      "score": 0.5931,
       "publishedAt": "2026-12-10T15:05:52.000Z",
       "summary": "A Blog post by Ai2 on Hugging Face",
       "tags": [
@@ -347,7 +462,7 @@
       "url": "https://arxiv.org/abs/2612.13694",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.6973,
+      "score": 0.5783,
       "publishedAt": "2026-12-09T12:34:13.000Z",
       "summary": "",
       "tags": [
@@ -356,13 +471,146 @@
       "engagementScore": 177
     },
     {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5743,
+      "publishedAt": "2026-12-11T21:05:42.000Z",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat",
+      "tags": [
+        "LLM",
+        "Vision",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "feedSource": "Hacker News",
+      "source": "impidev.substack.com",
+      "score": 0.5683,
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "summary": "An investigation into Anthropic’s financial and political ties to the TRACE Act’s sponsors, and what their proposed restrictions mean for Chinese open models and their derivatives.",
+      "tags": [
+        "LLM",
+        "Industry"
+      ],
+      "engagementScore": 1727
+    },
+    {
+      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
+      "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5652,
+      "publishedAt": "2026-12-11T19:24:02.000Z",
+      "summary": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.6671,
+      "score": 0.5565,
       "publishedAt": "2026-12-10T09:18:08.000Z",
       "summary": "",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "What Counts As a Measles Death?",
+      "url": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5545,
+      "publishedAt": "2026-12-11T17:23:37.000Z",
+      "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5515,
+      "publishedAt": "2026-12-11T16:50:02.000Z",
+      "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+      "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5387,
+      "publishedAt": "2026-12-11T14:26:56.000Z",
+      "summary": "Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5385,
+      "publishedAt": "2026-12-11T14:24:25.000Z",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr",
+      "tags": [
+        "Safety"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+      "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5256,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+      "tags": [
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
+      "url": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5176,
+      "publishedAt": "2026-12-11T10:30:00.000Z",
+      "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back",
+      "url": "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5149,
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
       "tags": [
         "AI"
       ],
@@ -373,7 +621,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6127,
+      "score": 0.5106,
       "publishedAt": "2026-12-10T17:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\"&gt;Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "tags": [
@@ -388,7 +636,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6127,
+      "score": 0.5106,
       "publishedAt": "2026-12-10T17:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "tags": [
@@ -403,7 +651,7 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6127,
+      "score": 0.5106,
       "publishedAt": "2026-12-10T17:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "tags": [
@@ -414,43 +662,15 @@
       "engagementScore": 0
     },
     {
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.6083,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5102,
+      "publishedAt": "2026-12-11T09:07:13.000Z",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
       "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.6083,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.6083,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "Open Source",
-        "Safety",
-        "Industry"
+        "RAG"
       ],
       "engagementScore": 0
     },
@@ -459,7 +679,7 @@
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6068,
+      "score": 0.5048,
       "publishedAt": "2026-12-10T16:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\"&gt;We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "tags": [
@@ -467,231 +687,6 @@
         "Vision",
         "Dev Tools",
         "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.6031,
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "tags": [
-        "LLM",
-        "Safety",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5903,
-      "publishedAt": "2026-12-10T13:10:00.000Z",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
-      "tags": [
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
-      "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5802,
-      "publishedAt": "2026-12-11T04:42:52.000Z",
-      "summary": "The single biggest video game ever took home the industry's top prize. What a shock.",
-      "tags": [
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.5782,
-      "publishedAt": "2026-12-09T19:14:53.000Z",
-      "summary": "",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5777,
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
-      "tags": [
-        "Research",
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5718,
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Gr",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.5646,
-      "publishedAt": "2026-12-09T17:04:49.000Z",
-      "summary": "",
-      "tags": [
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5551,
-      "publishedAt": "2026-12-11T00:00:13.000Z",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "tags": [
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5516,
-      "publishedAt": "2026-12-10T23:21:20.000Z",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "tags": [
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5443,
-      "publishedAt": "2026-12-10T21:59:56.000Z",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-",
-      "tags": [
-        "LLM",
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "feedSource": "Hacker News",
-      "source": "twitter.com",
-      "score": 0.5416,
-      "publishedAt": "2026-12-11T02:39:54.000Z",
-      "summary": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models, bu",
-      "tags": [
-        "ML Infra"
-      ],
-      "engagementScore": 294
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5415,
-      "publishedAt": "2026-12-10T21:28:16.000Z",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regiona",
-      "tags": [
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5365,
-      "publishedAt": "2026-12-10T20:31:32.000Z",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Worst Car Rental Ever",
-      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-      "feedSource": "Hacker News",
-      "source": "blog.rongarret.info",
-      "score": 0.5351,
-      "publishedAt": "2026-12-10T19:44:36.000Z",
-      "summary": "The last time I wrote a post like this was seventeen years ago . Bad things happen from time to time. For the most part I try to just deal…",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 621
-    },
-    {
-      "title": "Is Nvidia Too Big to Fail?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5335,
-      "publishedAt": "2026-12-10T19:58:19.000Z",
-      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5324,
-      "publishedAt": "2026-12-10T19:46:23.000Z",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5264,
-      "publishedAt": "2026-12-10T18:38:50.000Z",
-      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "tags": [
-        "Safety"
       ],
       "engagementScore": 0
     }
