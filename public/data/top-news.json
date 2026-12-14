@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:05:47.464Z",
+  "updatedAt": "2026-12-14T13:14:04.060Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,37 +8,246 @@
   ],
   "items": [
     {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17398v1 Announce Type: new \nAbstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from",
+      "tags": [
+        "LLM",
+        "Agents",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic f",
+      "tags": [
+        "LLM",
+        "Agents",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experime",
+      "tags": [
+        "Research",
+        "RAG"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hyp",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technolo",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model",
+      "tags": [
+        "LLM",
+        "Research",
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "feedSource": "arXiv",
+      "source": "arxiv.org",
+      "score": 0.8562,
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer audito",
+      "tags": [
+        "Research",
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214 is out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "feedSource": "Hacker News",
+      "source": "huggingface.co",
+      "score": 0.7829,
+      "publishedAt": "2026-12-14T12:06:02.000Z",
+      "summary": "Image-Text-to-Text model with 763B parameters. Download, explore files and run it on Hugging Face.",
+      "tags": [
+        "Open Source",
+        "Vision",
+        "ML Infra"
+      ],
+      "engagementScore": 45
+    },
+    {
       "title": "GPT-6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "feedSource": "Hacker News",
       "source": "openai.com",
-      "score": 0.8645,
+      "score": 0.7475,
       "publishedAt": "2026-12-11T18:57:48.000Z",
-      "summary": "",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "tags": [
         "LLM"
       ],
-      "engagementScore": 1739
+      "engagementScore": 1760
     },
     {
-      "title": "Unblockable Communication with Gravity [pdf]",
-      "url": "https://arxiv.org/abs/2511.16710",
-      "feedSource": "Hacker News",
-      "source": "arxiv.org",
-      "score": 0.7848,
-      "publishedAt": "2026-12-13T03:09:09.000Z",
-      "summary": "All modern wireless communication technologies are based on electromagnetism. However, electromagnetic signals are susceptible to screening and blocking, so their availability cannot be guaranteed in adverse environments. This raises a fundamental question: Can information be transmitted through a t",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.667,
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
+      "tags": [
+        "Research",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5781,
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+      "tags": [
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5755,
+      "publishedAt": "2026-12-14T11:30:00.000Z",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "tags": [
+        "Agents"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5728,
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
       "tags": [
         "AI"
       ],
-      "engagementScore": 45
+      "engagementScore": 0
+    },
+    {
+      "title": "Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off",
+      "url": "https://www.wired.com/story/best-oakywood-deals-december-2026/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5715,
+      "publishedAt": "2026-12-14T10:45:00.000Z",
+      "summary": "Upgrade your home office space or gift a gorgeous real wood accessory to a loved one with Oakywood’s sale.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5675,
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "summary": "Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.",
+      "tags": [
+        "Safety",
+        "Dev Tools",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "feedSource": "Hacker News",
+      "source": "tadhglewis.dev",
+      "score": 0.5593,
+      "publishedAt": "2026-12-14T11:52:31.000Z",
+      "summary": "recently GitHub Sponsors took a $1k fee on a $1k donation from @hyperknot, while GitHub quickly fixed that bug due to bad publicity, they’re still ignoring another bug I reported in 2025 that’s withholding thousands of dollars from open source devs.",
+      "tags": [
+        "Open Source"
+      ],
+      "engagementScore": 390
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.6721,
+      "score": 0.5544,
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "tags": [
@@ -51,46 +260,34 @@
       "url": "https://arxiv.org/abs/2509.24372",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.6351,
+      "score": 0.5262,
       "publishedAt": "2026-12-11T17:12:56.000Z",
+      "summary": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due t",
+      "tags": [
+        "LLM",
+        "ML Infra"
+      ],
+      "engagementScore": 228
+    },
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "feedSource": "Hacker News",
+      "source": "kidscreen.com",
+      "score": 0.5205,
+      "publishedAt": "2026-12-14T01:37:28.000Z",
       "summary": "",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 224
-    },
-    {
-      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
-      "url": "https://www.wired.com/review/rocco-essential-fridge/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5365,
-      "publishedAt": "2026-12-13T12:04:00.000Z",
-      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
-      "tags": [
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5361,
-      "publishedAt": "2026-12-13T12:00:00.000Z",
-      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
       "tags": [
         "AI"
       ],
-      "engagementScore": 0
+      "engagementScore": 528
     },
     {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.5336,
+      "score": 0.5124,
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "tags": [
@@ -98,72 +295,6 @@
         "Research"
       ],
       "engagementScore": 0
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5334,
-      "publishedAt": "2026-12-13T11:30:00.000Z",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "tags": [
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "feedSource": "Hacker News",
-      "source": "arstechnica.com",
-      "score": 0.5321,
-      "publishedAt": "2026-12-13T13:10:05.000Z",
-      "summary": "",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 444
-    },
-    {
-      "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
-      "url": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5294,
-      "publishedAt": "2026-12-13T10:45:00.000Z",
-      "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
-      "url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5254,
-      "publishedAt": "2026-12-13T10:00:00.000Z",
-      "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
-      "tags": [
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "feedSource": "Hacker News",
-      "source": "sid.ai",
-      "score": 0.5251,
-      "publishedAt": "2026-12-13T19:06:06.000Z",
-      "summary": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 165
     },
     {
       "title": "Investing in San Francisco",
@@ -248,39 +379,118 @@
       "engagementScore": 0
     },
     {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
       "feedSource": "Hacker News",
-      "source": "github.com",
-      "score": 0.5079,
-      "publishedAt": "2026-12-13T14:26:20.000Z",
-      "summary": "Your BitTorrent swiss army knife for AI model P2P sharing - pirateface/pirateface_cli",
+      "source": "nvd.nist.gov",
+      "score": 0.4958,
+      "publishedAt": "2026-12-14T00:31:21.000Z",
+      "summary": "The CVE has recently been published to the CVE List and is now included within the NVD dataset.",
       "tags": [
-        "ML Infra"
+        "AI"
       ],
-      "engagementScore": 192
+      "engagementScore": 310
     },
     {
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "feedSource": "Hacker News",
-      "source": "air.security",
-      "score": 0.4899,
-      "publishedAt": "2026-12-13T18:47:49.000Z",
-      "summary": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigge",
+      "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4828,
+      "publishedAt": "2026-12-14T11:25:38.000Z",
+      "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys.\nThe article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder.",
       "tags": [
-        "LLM",
         "Agents",
+        "Vision",
         "Dev Tools"
       ],
-      "engagementScore": 65
+      "engagementScore": 0
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "feedSource": "Hacker News",
+      "source": "sid.ai",
+      "score": 0.4805,
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "summary": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
+      "tags": [
+        "LLM",
+        "Research"
+      ],
+      "engagementScore": 420
+    },
+    {
+      "title": "What happened when Shanghai&#039;s AI industry grew too fast for the party to keep up",
+      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4779,
+      "publishedAt": "2026-12-14T10:25:27.000Z",
+      "summary": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked.\nThe article What happened when Shanghai&#039;s AI industry grew too fast for the party to keep up appeared first on The Decoder.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "feedSource": "Hacker News",
+      "source": "movq.de",
+      "score": 0.4754,
+      "publishedAt": "2026-12-14T11:23:15.000Z",
+      "summary": "blog - git - desktop - contact",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 41
+    },
+    {
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://www.wired.com/review/rocco-essential-fridge/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4502,
+      "publishedAt": "2026-12-13T12:04:00.000Z",
+      "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.",
+      "tags": [
+        "RAG"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+      "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4498,
+      "publishedAt": "2026-12-13T12:00:00.000Z",
+      "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4471,
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "tags": [
+        "Vision"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "People worry they&#039;ll forget how to think for themselves, Anthropic survey finds",
       "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4827,
+      "score": 0.4042,
       "publishedAt": "2026-12-13T19:15:52.000Z",
       "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves.\nThe a",
       "tags": [
@@ -289,25 +499,11 @@
       "engagementScore": 0
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "feedSource": "Hacker News",
-      "source": "science.caseyhandmer.com",
-      "score": 0.4729,
-      "publishedAt": "2026-12-12T21:44:48.000Z",
-      "summary": "While I’m working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer’s research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite",
-      "tags": [
-        "Research",
-        "Vision"
-      ],
-      "engagementScore": 687
-    },
-    {
       "title": "Nvidia&#039;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
       "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4627,
+      "score": 0.3842,
       "publishedAt": "2026-12-13T15:08:42.000Z",
       "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game the",
       "tags": [
@@ -324,7 +520,7 @@
       "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.46,
+      "score": 0.3815,
       "publishedAt": "2026-12-13T14:35:39.000Z",
       "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-o",
       "tags": [
@@ -338,7 +534,7 @@
       "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.454,
+      "score": 0.3756,
       "publishedAt": "2026-12-13T13:22:12.000Z",
       "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI s",
       "tags": [
@@ -347,26 +543,11 @@
       "engagementScore": 0
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4464,
-      "publishedAt": "2026-12-12T19:13:34.000Z",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
-      "tags": [
-        "Agents",
-        "Research",
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Math professor calls OpenAI&#039;s new extended Riemann hypothesis proof &quot;a psychedelic dream conjured up by a superhuman AI&quot;",
       "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4444,
+      "score": 0.3659,
       "publishedAt": "2026-12-13T11:22:52.000Z",
       "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathemati",
       "tags": [
@@ -380,7 +561,7 @@
       "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.441,
+      "score": 0.3625,
       "publishedAt": "2026-12-13T10:41:16.000Z",
       "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. B",
       "tags": [
@@ -390,11 +571,26 @@
       "engagementScore": 0
     },
     {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.3601,
+      "publishedAt": "2026-12-12T19:13:34.000Z",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei",
+      "tags": [
+        "Agents",
+        "Research",
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.4367,
+      "score": 0.3504,
       "publishedAt": "2026-12-12T17:24:57.000Z",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl",
       "tags": [
@@ -403,91 +599,11 @@
       "engagementScore": 0
     },
     {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4131,
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "tags": [
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-      "url": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4078,
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-      "tags": [
-        "Research",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Arctic Gets a Failing Report Card for 2026",
-      "url": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4051,
-      "publishedAt": "2026-12-12T11:30:00.000Z",
-      "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-      "tags": [
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.3901,
-      "publishedAt": "2026-12-11T18:23:07.000Z",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "OpenAI details Codex&#039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3632,
-      "publishedAt": "2026-12-12T18:41:18.000Z",
-      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usa",
-      "tags": [
-        "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Download: AI&#8217;s IVF gamble and Nvidia&#8217;s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.3596,
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.3584,
+      "score": 0.3401,
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
       "tags": [
@@ -500,54 +616,11 @@
       "url": "https://huggingface.co/blog/hf-s3ream",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.3584,
+      "score": 0.3401,
       "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "",
+      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
       "tags": [
         "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Britain&#039;s AI safety watchdog laid out its first playbook for frontier models",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3565,
-      "publishedAt": "2026-12-12T17:18:55.000Z",
-      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says f",
-      "tags": [
-        "LLM",
-        "Research",
-        "Open Source",
-        "Safety",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.3412,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrou",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.3412,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI",
-      "tags": [
-        "Dev Tools"
       ],
       "engagementScore": 0
     },
@@ -558,9 +631,9 @@
       "source": "huggingface.co",
       "score": 0.3401,
       "publishedAt": "2026-12-10T19:15:09.000Z",
-      "summary": "",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
       "tags": [
-        "AI"
+        "Open Source"
       ],
       "engagementScore": 0
     },
@@ -613,75 +686,6 @@
       "summary": "",
       "tags": [
         "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-      "tags": [
-        "Open Source",
-        "Safety",
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3394,
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3342,
-      "publishedAt": "2026-12-11T22:14:33.000Z",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod",
-      "tags": [
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3281,
-      "publishedAt": "2026-12-11T21:05:42.000Z",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat",
-      "tags": [
-        "LLM",
-        "Vision",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.2923,
-      "publishedAt": "2026-12-11T14:24:25.000Z",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr",
-      "tags": [
-        "Safety"
       ],
       "engagementScore": 0
     }
