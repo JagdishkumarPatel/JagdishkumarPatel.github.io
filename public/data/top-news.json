@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:43:34.210Z",
+  "updatedAt": "2026-12-16T16:53:05.998Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,51 +8,79 @@
   ],
   "items": [
     {
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "feedSource": "Hacker News",
+      "source": "openai.com",
+      "score": 1.0063,
+      "publishedAt": "2026-12-16T13:05:07.000Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 47
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.9376,
+      "publishedAt": "2026-12-16T14:01:47.000Z",
+      "summary": "The loader, or dynamic linker, builds a process’s memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-like systems, the loader is tightly coupled with the C library. A program that uses a loader of its own",
+      "tags": [
+        "Vision"
+      ],
+      "engagementScore": 121
+    },
+    {
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "feedSource": "Hacker News",
       "source": "help.openai.com",
-      "score": 0.9992,
+      "score": 0.9211,
       "publishedAt": "2026-12-15T16:30:49.000Z",
       "summary": "Review the latest updates and release notes for ChatGPT.",
       "tags": [
         "LLM",
         "Dev Tools"
       ],
-      "engagementScore": 146
+      "engagementScore": 155
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.9143,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
       "feedSource": "Hacker News",
       "source": "openai.com",
-      "score": 0.975,
+      "score": 0.894,
       "publishedAt": "2026-12-14T19:02:44.000Z",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "tags": [
         "LLM"
       ],
-      "engagementScore": 1671
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.9519,
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
+      "engagementScore": 1683
     },
     {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.9519,
+      "score": 0.8705,
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "tags": [
@@ -62,24 +90,24 @@
       "engagementScore": 0
     },
     {
-      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "feedSource": "Hacker News",
-      "source": "anthropic.com",
-      "score": 0.94,
-      "publishedAt": "2026-12-15T17:29:55.000Z",
-      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.8705,
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "tags": [
-        "LLM"
+        "AI"
       ],
-      "engagementScore": 43
+      "engagementScore": 0
     },
     {
       "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
       "url": "https://arxiv.org/abs/2612.22966",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engin",
       "tags": [
@@ -96,7 +124,7 @@
       "url": "https://arxiv.org/abs/2612.22969",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.22969v1 Announce Type: new \nAbstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not repl",
       "tags": [
@@ -110,7 +138,7 @@
       "url": "https://arxiv.org/abs/2612.22981",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.22981v1 Announce Type: new \nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting",
       "tags": [
@@ -125,7 +153,7 @@
       "url": "https://arxiv.org/abs/2612.22994",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.22994v1 Announce Type: new \nAbstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural la",
       "tags": [
@@ -139,7 +167,7 @@
       "url": "https://arxiv.org/abs/2612.22997",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.22997v1 Announce Type: new \nAbstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task diffic",
       "tags": [
@@ -152,7 +180,7 @@
       "url": "https://arxiv.org/abs/2612.23011",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.23011v1 Announce Type: new \nAbstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial Verification Protocol that fixes the event universe b",
       "tags": [
@@ -165,7 +193,7 @@
       "url": "https://arxiv.org/abs/2612.23020",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.23020v1 Announce Type: new \nAbstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization have steadily expanded the toolbox of potential solver m",
       "tags": [
@@ -180,7 +208,7 @@
       "url": "https://arxiv.org/abs/2612.23041",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9073,
+      "score": 0.8313,
       "publishedAt": "2026-12-16T05:00:00.000Z",
       "summary": "arXiv:2612.23041v1 Announce Type: new \nAbstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs)",
       "tags": [
@@ -195,7 +223,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.879,
+      "score": 0.7976,
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "tags": [
@@ -210,7 +238,7 @@
       "url": "https://www.anthropic.com/institute/scaling-agents",
       "feedSource": "Hacker News",
       "source": "anthropic.com",
-      "score": 0.8644,
+      "score": 0.7876,
       "publishedAt": "2026-12-15T08:52:19.000Z",
       "summary": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
       "tags": [
@@ -218,14 +246,14 @@
         "Agents",
         "Research"
       ],
-      "engagementScore": 34
+      "engagementScore": 37
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8644,
+      "score": 0.783,
       "publishedAt": "2026-12-15T06:00:00.000Z",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "tags": [
@@ -234,24 +262,63 @@
       "engagementScore": 0
     },
     {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.7664,
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "summary": "",
+      "tags": [
+        "Open Source"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
       "url": "https://arxiv.org/abs/2612.19018",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.82,
+      "score": 0.7477,
       "publishedAt": "2026-12-15T15:44:26.000Z",
       "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends bot",
       "tags": [
         "LLM"
       ],
-      "engagementScore": 53
+      "engagementScore": 57
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "feedSource": "Hacker News",
+      "source": "blog.google",
+      "score": 0.7297,
+      "publishedAt": "2026-12-16T16:03:28.000Z",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 153
+    },
+    {
+      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+      "url": "https://arxiv.org/abs/2612.15100",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.7173,
+      "publishedAt": "2026-12-15T19:50:42.000Z",
+      "summary": "",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 18
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.7915,
+      "score": 0.7101,
       "publishedAt": "2026-12-14T20:00:00.000Z",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "tags": [
@@ -260,24 +327,11 @@
       "engagementScore": 0
     },
     {
-      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
-      "url": "https://arxiv.org/abs/2612.15100",
-      "feedSource": "Hacker News",
-      "source": "arxiv.org",
-      "score": 0.7872,
-      "publishedAt": "2026-12-15T19:50:42.000Z",
-      "summary": "",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 16
-    },
-    {
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.7769,
+      "score": 0.6955,
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "tags": [
@@ -290,7 +344,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.7769,
+      "score": 0.6955,
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "tags": [
@@ -301,40 +355,76 @@
       "engagementScore": 0
     },
     {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.7331,
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.6884,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "",
       "tags": [
-        "LLM",
-        "Research"
+        "AI"
       ],
       "engagementScore": 0
     },
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "feedSource": "Hacker News",
-      "source": "blog.google",
-      "score": 0.7219,
-      "publishedAt": "2026-12-15T22:07:20.000Z",
-      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.67,
+      "publishedAt": "2026-12-16T14:10:00.000Z",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
       "tags": [
-        "LLM",
-        "Vision",
-        "Dev Tools"
+        "AI"
       ],
-      "engagementScore": 318
+      "engagementScore": 0
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6691,
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6662,
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6632,
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+      "tags": [
+        "ML Infra"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7211,
+      "score": 0.6505,
       "publishedAt": "2026-12-15T18:00:53.000Z",
       "summary": "",
       "tags": [
@@ -343,37 +433,37 @@
       "engagementScore": 0
     },
     {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.707,
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "summary": "",
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6457,
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha",
       "tags": [
         "AI"
       ],
       "engagementScore": 0
     },
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "feedSource": "Hacker News",
-      "source": "openai.com",
-      "score": 0.7062,
-      "publishedAt": "2026-12-11T18:57:48.000Z",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.6365,
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
       "tags": [
-        "LLM"
+        "Open Source"
       ],
-      "engagementScore": 1777
+      "engagementScore": 0
     },
     {
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.7034,
+      "score": 0.6329,
       "publishedAt": "2026-12-15T15:13:08.000Z",
       "summary": "A Blog post by IBM Research on Hugging Face",
       "tags": [
@@ -383,11 +473,173 @@
       "engagementScore": 0
     },
     {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.583,
+      "publishedAt": "2026-12-16T16:34:02.000Z",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibau",
+      "tags": [
+        "LLM",
+        "Agents"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5787,
+      "publishedAt": "2026-12-16T15:45:27.000Z",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5745,
+      "publishedAt": "2026-12-16T14:58:08.000Z",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's d",
+      "tags": [
+        "LLM",
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+      "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5691,
+      "publishedAt": "2026-12-16T13:57:42.000Z",
+      "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+      "tags": [
+        "RAG"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5651,
+      "publishedAt": "2026-12-16T13:13:06.000Z",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid",
+      "tags": [
+        "LLM",
+        "Safety"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+      "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5586,
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+      "tags": [
+        "Research",
+        "Vision",
+        "Safety"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5573,
+      "publishedAt": "2026-12-16T11:45:00.000Z",
+      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+      "url": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5562,
+      "publishedAt": "2026-12-16T11:33:00.000Z",
+      "summary": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.556,
+      "publishedAt": "2026-12-16T11:30:00.000Z",
+      "summary": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+      "tags": [
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Lectric XP Lite3 Review: Beginner-First",
+      "url": "https://www.wired.com/review/lectric-xp-lite-3/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5546,
+      "publishedAt": "2026-12-16T11:15:00.000Z",
+      "summary": "I’d never ridden an ebike before this one, and now I never want to go back.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5533,
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+      "tags": [
+        "LLM",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
+      "url": "https://www.wired.com/story/best-smart-bird-feeders/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5533,
+      "publishedAt": "2026-12-16T11:00:00.000Z",
+      "summary": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6175,
+      "score": 0.5524,
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\"&gt;Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "tags": [
@@ -403,7 +655,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "feedSource": "Google AI",
       "source": "blog.google",
-      "score": 0.6146,
+      "score": 0.5495,
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp\"&gt;See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "tags": [
@@ -420,7 +672,7 @@
       "url": "https://huggingface.co/blog/diffusersjs",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.6072,
+      "score": 0.5367,
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "summary": "",
       "tags": [
@@ -433,269 +685,11 @@
       "url": "https://huggingface.co/blog/phonon-small",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.6072,
+      "score": 0.5367,
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "summary": "",
       "tags": [
         "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "feedSource": "Google AI",
-      "source": "blog.google",
-      "score": 0.6,
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\"&gt;New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "tags": [
-        "Research",
-        "RAG",
-        "Vision",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "feedSource": "Google AI",
-      "source": "blog.google",
-      "score": 0.5942,
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\"&gt;AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "tags": [
-        "RAG",
-        "Vision",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5893,
-      "publishedAt": "2026-12-15T13:10:00.000Z",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5615,
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
-      "tags": [
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5506,
-      "publishedAt": "2026-12-15T23:20:39.000Z",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5483,
-      "publishedAt": "2026-12-15T22:54:44.000Z",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks",
-      "tags": [
-        "ML Infra"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5366,
-      "publishedAt": "2026-12-15T20:43:30.000Z",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety mo",
-      "tags": [
-        "Agents",
-        "Research",
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Muse AI now has a Windows app",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5348,
-      "publishedAt": "2026-12-15T20:23:29.000Z",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#823",
-      "tags": [
-        "Agents",
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-      "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5329,
-      "publishedAt": "2026-12-15T20:01:22.000Z",
-      "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-      "tags": [
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5277,
-      "publishedAt": "2026-12-15T19:03:50.000Z",
-      "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5236,
-      "publishedAt": "2026-12-15T18:17:00.000Z",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI t",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-      "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5189,
-      "publishedAt": "2026-12-15T17:24:20.000Z",
-      "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5151,
-      "publishedAt": "2026-12-15T16:42:22.000Z",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "tags": [
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5116,
-      "publishedAt": "2026-12-15T16:03:16.000Z",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared",
-      "tags": [
-        "RAG",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5113,
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.505,
-      "publishedAt": "2026-12-15T14:48:54.000Z",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database o",
-      "tags": [
-        "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-      "url": "https://www.wired.com/story/gifts-for-friends/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4926,
-      "publishedAt": "2026-12-15T12:30:00.000Z",
-      "summary": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-      "url": "https://www.wired.com/story/best-wireless-earbuds/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4901,
-      "publishedAt": "2026-12-15T12:02:00.000Z",
-      "summary": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4874,
-      "publishedAt": "2026-12-15T11:30:59.000Z",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software",
-      "tags": [
-        "Open Source",
-        "Dev Tools"
       ],
       "engagementScore": 0
     }
