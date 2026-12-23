@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:22:38.125Z",
+  "updatedAt": "2026-12-23T20:29:07.381Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,39 +8,66 @@
   ],
   "items": [
     {
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "feedSource": "Hacker News",
+      "source": "anthropic.com",
+      "score": 1.0003,
+      "publishedAt": "2026-12-23T16:41:44.000Z",
+      "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+      "tags": [
+        "Open Source",
+        "Dev Tools"
+      ],
+      "engagementScore": 42
+    },
+    {
       "title": "An update on OpenAI's approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update/",
       "feedSource": "Hacker News",
       "source": "openai.com",
-      "score": 0.9515,
+      "score": 0.9039,
       "publishedAt": "2026-12-22T22:40:46.000Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "tags": [
         "LLM",
         "Safety"
       ],
-      "engagementScore": 74
+      "engagementScore": 80
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "feedSource": "OpenAI",
+      "source": "openai.com",
+      "score": 0.888,
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "feedSource": "Hacker News",
       "source": "anthropic.com",
-      "score": 0.9091,
+      "score": 0.8574,
       "publishedAt": "2026-12-21T19:36:02.000Z",
       "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
       "tags": [
         "LLM",
         "Dev Tools"
       ],
-      "engagementScore": 1288
+      "engagementScore": 1290
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.9034,
+      "score": 0.8515,
       "publishedAt": "2026-12-22T19:00:00.000Z",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "tags": [
@@ -50,11 +77,25 @@
       "engagementScore": 0
     },
     {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "feedSource": "Hacker News",
+      "source": "huggingface.co",
+      "score": 0.8442,
+      "publishedAt": "2026-12-23T14:42:01.000Z",
+      "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "tags": [
+        "Open Source",
+        "Dev Tools"
+      ],
+      "engagementScore": 309
+    },
+    {
       "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
       "url": "https://arxiv.org/abs/2612.35591",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35591v1 Announce Type: new \nAbstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent a",
       "tags": [
@@ -67,7 +108,7 @@
       "url": "https://arxiv.org/abs/2612.35695",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35695v1 Announce Type: new \nAbstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes",
       "tags": [
@@ -82,7 +123,7 @@
       "url": "https://arxiv.org/abs/2612.35709",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35709v1 Announce Type: new \nAbstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks diffe",
       "tags": [
@@ -97,7 +138,7 @@
       "url": "https://arxiv.org/abs/2612.35713",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35713v1 Announce Type: new \nAbstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three",
       "tags": [
@@ -115,7 +156,7 @@
       "url": "https://arxiv.org/abs/2612.35728",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35728v1 Announce Type: new \nAbstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where",
       "tags": [
@@ -131,7 +172,7 @@
       "url": "https://arxiv.org/abs/2612.35735",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35735v1 Announce Type: new \nAbstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge o",
       "tags": [
@@ -146,7 +187,7 @@
       "url": "https://arxiv.org/abs/2612.35740",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35740v1 Announce Type: new \nAbstract: Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses ea",
       "tags": [
@@ -160,7 +201,7 @@
       "url": "https://arxiv.org/abs/2612.35756",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8552,
+      "score": 0.8068,
       "publishedAt": "2026-12-23T05:00:00.000Z",
       "summary": "arXiv:2612.35756v1 Announce Type: new \nAbstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attenti",
       "tags": [
@@ -176,7 +217,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.8523,
+      "score": 0.8005,
       "publishedAt": "2026-12-22T12:00:00.000Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "tags": [
@@ -186,53 +227,24 @@
       "engagementScore": 0
     },
     {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "feedSource": "Hacker News",
-      "source": "openai.com",
-      "score": 0.8304,
-      "publishedAt": "2026-12-21T13:58:01.000Z",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 644
-    },
-    {
       "title": "Making AI represent knowledge more accurately using less space",
       "url": "https://arxiv.org/abs/2612.32595",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.8163,
+      "score": 0.7688,
       "publishedAt": "2026-12-22T21:20:14.000Z",
       "summary": "Hyperbolic space, a non-Euclidean geometry in which volume grows exponentially with distance, has become the standard setting for embedding hierarchies such as taxonomies and lexical databases. We explore how far this idea can be pushed by changing how hyperbolic embeddings are built and trained, ra",
       "tags": [
         "RAG"
       ],
-      "engagementScore": 65
-    },
-    {
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "url": "https://arxiv.org/abs/2612.03914",
-      "feedSource": "Hacker News",
-      "source": "arxiv.org",
-      "score": 0.7658,
-      "publishedAt": "2026-12-22T22:41:02.000Z",
-      "summary": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal API -- the model should either write what was requested or clearly separate any suggested changes from the main draft. We ran 2,175 live API eval",
-      "tags": [
-        "LLM",
-        "Safety",
-        "Dev Tools"
-      ],
-      "engagementScore": 20
+      "engagementScore": 66
     },
     {
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.7648,
+      "score": 0.713,
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "tags": [
@@ -241,11 +253,77 @@
       "engagementScore": 0
     },
     {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.7051,
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "tags": [
+        "Agents"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6656,
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6656,
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
+      "tags": [
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6656,
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
+      "tags": [
+        "Vision",
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6432,
+      "publishedAt": "2026-12-23T13:10:00.000Z",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.6919,
+      "score": 0.6401,
       "publishedAt": "2026-12-21T14:00:00.000Z",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "tags": [
@@ -259,21 +337,21 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "feedSource": "Hacker News",
       "source": "blog.google",
-      "score": 0.6791,
+      "score": 0.6395,
       "publishedAt": "2026-12-22T19:47:35.000Z",
       "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
       "tags": [
         "LLM",
         "Agents"
       ],
-      "engagementScore": 454
+      "engagementScore": 473
     },
     {
       "title": "This astrophysicist’s techniques could reveal the very first stars",
       "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.6662,
+      "score": 0.6247,
       "publishedAt": "2026-12-23T10:00:00.000Z",
       "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a po",
       "tags": [
@@ -286,7 +364,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.6336,
+      "score": 0.5818,
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "tags": [
@@ -299,7 +377,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.6316,
+      "score": 0.5798,
       "publishedAt": "2026-12-21T05:44:00.000Z",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "tags": [
@@ -308,15 +386,98 @@
       "engagementScore": 0
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "feedSource": "OpenAI",
-      "source": "openai.com",
-      "score": 0.5898,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5716,
+      "publishedAt": "2026-12-23T18:02:00.000Z",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
       "tags": [
-        "LLM"
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5645,
+      "publishedAt": "2026-12-23T16:42:13.000Z",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5629,
+      "publishedAt": "2026-12-23T16:24:01.000Z",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
+      "tags": [
+        "LLM",
+        "Research",
+        "Safety"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5595,
+      "publishedAt": "2026-12-23T15:45:35.000Z",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
+      "tags": [
+        "Industry"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.5581,
+      "publishedAt": "2026-12-23T15:30:08.000Z",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
+      "tags": [
+        "LLM",
+        "Open Source",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "feedSource": "Hacker News",
+      "source": "notebookcheck.net",
+      "score": 0.5439,
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 556
+    },
+    {
+      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5394,
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
+      "tags": [
+        "AI"
       ],
       "engagementScore": 0
     },
@@ -325,7 +486,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.5898,
+      "score": 0.538,
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "tags": [
@@ -335,37 +496,11 @@
       "engagementScore": 0
     },
     {
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5776,
-      "publishedAt": "2026-12-23T12:02:32.000Z",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-      "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5774,
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
       "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.576,
+      "score": 0.538,
       "publishedAt": "2026-12-23T11:45:00.000Z",
       "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
       "tags": [
@@ -378,7 +513,7 @@
       "url": "https://www.wired.com/story/best-unlimited-phone-plans/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5747,
+      "score": 0.5367,
       "publishedAt": "2026-12-23T11:30:00.000Z",
       "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&amp;T, T-Mobile, and Verizon.",
       "tags": [
@@ -391,7 +526,7 @@
       "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.572,
+      "score": 0.534,
       "publishedAt": "2026-12-23T11:00:00.000Z",
       "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
       "tags": [
@@ -404,7 +539,7 @@
       "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.572,
+      "score": 0.534,
       "publishedAt": "2026-12-23T11:00:00.000Z",
       "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
       "tags": [
@@ -417,7 +552,7 @@
       "url": "https://www.wired.com/review/bose-lifestyle-ultra-speaker/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5707,
+      "score": 0.5327,
       "publishedAt": "2026-12-23T10:45:00.000Z",
       "summary": "It’s a stylish speaker with big sound and good connectivity, but lacks the impact to send the competition packing.",
       "tags": [
@@ -426,24 +561,11 @@
       "engagementScore": 0
     },
     {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5702,
-      "publishedAt": "2026-12-23T10:39:56.000Z",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Best Dell Laptops and Monitors (2026)",
       "url": "https://www.wired.com/story/best-dell-laptops-and-monitors/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5694,
+      "score": 0.5314,
       "publishedAt": "2026-12-23T10:31:00.000Z",
       "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
       "tags": [
@@ -456,7 +578,7 @@
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5694,
+      "score": 0.5314,
       "publishedAt": "2026-12-23T10:30:00.000Z",
       "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
       "tags": [
@@ -465,11 +587,24 @@
       "engagementScore": 0
     },
     {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "feedSource": "Hacker News",
+      "source": "adriankrebs.ch",
+      "score": 0.5221,
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 167
+    },
+    {
       "title": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
       "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.5447,
+      "score": 0.5032,
       "publishedAt": "2026-12-22T13:10:00.000Z",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160;",
       "tags": [
@@ -478,37 +613,26 @@
       "engagementScore": 0
     },
     {
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "feedSource": "Hacker News",
-      "source": "nytimes.com",
-      "score": 0.5355,
-      "publishedAt": "2026-12-23T01:42:43.000Z",
-      "summary": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
+      "title": "Anthropic&#039;s &quot;shadow company&quot; of AI agents shows just how weird the future of work could get",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4911,
+      "publishedAt": "2026-12-23T20:23:10.000Z",
+      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargo",
       "tags": [
-        "AI"
+        "LLM",
+        "Agents",
+        "Dev Tools"
       ],
-      "engagementScore": 806
-    },
-    {
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "feedSource": "Hacker News",
-      "source": "techcrunch.com",
-      "score": 0.5286,
-      "publishedAt": "2026-12-23T06:40:41.000Z",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn’t reflect its Search team’s official guidance.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 30
+      "engagementScore": 0
     },
     {
       "title": "AI in science: 5 existential questions, answered",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.5262,
+      "score": 0.4847,
       "publishedAt": "2026-12-22T10:00:00.000Z",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
       "tags": [
@@ -521,7 +645,7 @@
       "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.5262,
+      "score": 0.4847,
       "publishedAt": "2026-12-22T10:00:00.000Z",
       "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and h",
       "tags": [
@@ -534,24 +658,10 @@
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.5223,
+      "score": 0.4774,
       "publishedAt": "2026-12-21T18:12:39.000Z",
       "summary": "A Blog post by Liquid AI on Hugging Face",
       "tags": [
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.5155,
-      "publishedAt": "2026-12-21T17:08:49.000Z",
-      "summary": "A Blog post by NVIDIA on Hugging Face",
-      "tags": [
-        "Agents",
         "Open Source"
       ],
       "engagementScore": 0
@@ -561,7 +671,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.5104,
+      "score": 0.4724,
       "publishedAt": "2026-12-22T23:28:05.000Z",
       "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging",
       "tags": [
@@ -570,128 +680,16 @@
       "engagementScore": 0
     },
     {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5031,
-      "publishedAt": "2026-12-22T22:06:34.000Z",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4913,
-      "publishedAt": "2026-12-22T19:54:24.000Z",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4857,
-      "publishedAt": "2026-12-23T12:10:16.000Z",
-      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agenci",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "feedSource": "Hugging Face",
+      "source": "huggingface.co",
+      "score": 0.4706,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
       "tags": [
         "Agents",
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Anthropic&#039;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4821,
-      "publishedAt": "2026-12-23T11:25:58.000Z",
-      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessio",
-      "tags": [
-        "LLM",
-        "Agents",
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4788,
-      "publishedAt": "2026-12-22T17:33:24.000Z",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mik",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "How a Stanford researcher used the word &quot;may&quot; to expose a flaw in AI-generated hypotheses",
-      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4684,
-      "publishedAt": "2026-12-23T08:35:56.000Z",
-      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim throug",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.442,
-      "publishedAt": "2026-12-22T10:41:22.000Z",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio",
-      "tags": [
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.4413,
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
-      "tags": [
-        "LLM",
-        "Research",
         "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "feedSource": "Google AI",
-      "source": "blog.google",
-      "score": 0.4212,
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\"&gt;Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "tags": [
-        "LLM",
-        "RAG",
-        "Vision",
-        "Dev Tools"
       ],
       "engagementScore": 0
     }
