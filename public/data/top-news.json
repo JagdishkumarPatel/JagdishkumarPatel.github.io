@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:00:41.198Z",
+  "updatedAt": "2026-12-25T18:30:47.515Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -12,20 +12,23 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "feedSource": "Hacker News",
       "source": "openai.com",
-      "score": 0.9253,
+      "score": 0.864,
       "publishedAt": "2026-12-24T02:13:48.000Z",
-      "summary": "",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "tags": [
-        "AI"
+        "LLM",
+        "Agents",
+        "Safety",
+        "Industry"
       ],
-      "engagementScore": 453
+      "engagementScore": 459
     },
     {
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "url": "https://arxiv.org/abs/2612.39780",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contr",
       "tags": [
@@ -41,7 +44,7 @@
       "url": "https://arxiv.org/abs/2612.39815",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creatin",
       "tags": [
@@ -55,7 +58,7 @@
       "url": "https://arxiv.org/abs/2612.39824",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyp",
       "tags": [
@@ -71,7 +74,7 @@
       "url": "https://arxiv.org/abs/2612.39826",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39826v1 Announce Type: new \nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM)",
       "tags": [
@@ -84,7 +87,7 @@
       "url": "https://arxiv.org/abs/2612.39836",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39836v1 Announce Type: new \nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whet",
       "tags": [
@@ -98,7 +101,7 @@
       "url": "https://arxiv.org/abs/2612.39837",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can de",
       "tags": [
@@ -114,7 +117,7 @@
       "url": "https://arxiv.org/abs/2612.39856",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39856v1 Announce Type: new \nAbstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usa",
       "tags": [
@@ -129,7 +132,7 @@
       "url": "https://arxiv.org/abs/2612.39857",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8781,
+      "score": 0.8203,
       "publishedAt": "2026-12-25T05:00:00.000Z",
       "summary": "arXiv:2612.39857v1 Announce Type: new \nAbstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates",
       "tags": [
@@ -154,11 +157,51 @@
       "engagementScore": 1292
     },
     {
+      "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "feedSource": "Hacker News",
+      "source": "huggingface.co",
+      "score": 0.6798,
+      "publishedAt": "2026-12-25T16:03:19.000Z",
+      "summary": "Text Generation model with 27B parameters. Download, explore files and run it on Hugging Face.",
+      "tags": [
+        "Open Source",
+        "ML Infra"
+      ],
+      "engagementScore": 6
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6362,
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.557,
+      "publishedAt": "2026-12-25T13:19:01.000Z",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.6144,
+      "score": 0.5524,
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "tags": [
@@ -171,7 +214,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.6144,
+      "score": 0.5524,
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "tags": [
@@ -183,11 +226,102 @@
       "engagementScore": 0
     },
     {
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5499,
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Element Roku TV Smart Projector Review: Simply Budget",
+      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5459,
+      "publishedAt": "2026-12-25T11:15:00.000Z",
+      "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "feedSource": "Hacker News",
+      "source": "grugbrain.dev",
+      "score": 0.5448,
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "summary": "",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 421
+    },
+    {
+      "title": "Folding Phones Finally Broke Through in 2026",
+      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5446,
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5446,
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Everything to Look for When Buying a New Laptop Right Now",
+      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5419,
+      "publishedAt": "2026-12-25T10:30:00.000Z",
+      "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "tags": [
+        "RAG"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "This Is What a Quantum Guitar Sounds Like",
+      "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5392,
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.5779,
+      "score": 0.5159,
       "publishedAt": "2026-12-22T19:00:00.000Z",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "tags": [
@@ -197,24 +331,11 @@
       "engagementScore": 0
     },
     {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.5458,
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "feedSource": "OpenAI",
       "source": "openai.com",
-      "score": 0.5269,
+      "score": 0.5124,
       "publishedAt": "2026-12-22T12:00:00.000Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "tags": [
@@ -277,68 +398,109 @@
       "engagementScore": 0
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
       "feedSource": "Hacker News",
-      "source": "github.com",
-      "score": 0.506,
-      "publishedAt": "2026-12-24T20:02:13.000Z",
-      "summary": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat…",
+      "source": "docs.inference.coop",
+      "score": 0.5064,
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "summary": "Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 108
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.4962,
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "feedSource": "Hacker News",
+      "source": "hol.org",
+      "score": 0.49,
+      "publishedAt": "2026-12-25T12:52:34.000Z",
+      "summary": "France halted Amendes.gouv.fr fine payments after ANSSI confirmed a compromise. A leaked archive holds 2,731,067 fine references and partial card data.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 102
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "feedSource": "Hacker News",
+      "source": "blog.remote-mcp.com",
+      "score": 0.4798,
+      "publishedAt": "2026-12-25T14:59:14.000Z",
+      "summary": "A survivor’s guide to coding when the robots are helping (badly)",
       "tags": [
         "LLM",
         "Dev Tools"
       ],
-      "engagementScore": 487
+      "engagementScore": 58
     },
     {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "feedSource": "Hacker News",
-      "source": "rewirenewsgroup.com",
-      "score": 0.4987,
-      "publishedAt": "2026-12-24T21:58:46.000Z",
-      "summary": "Three recent lawsuits by former Amazon warehouse staff allege the company pushed them dangerously hard during pregnancy. Several plaintiffs say they suffered medical emergencies as a result.",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4731,
+      "publishedAt": "2026-12-25T14:43:05.000Z",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Me",
       "tags": [
         "AI"
       ],
-      "engagementScore": 306
+      "engagementScore": 0
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
       "feedSource": "Hacker News",
-      "source": "vectorwire.ai",
-      "score": 0.4977,
-      "publishedAt": "2026-12-24T11:33:09.000Z",
-      "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+      "source": "science.org",
+      "score": 0.4729,
+      "publishedAt": "2026-12-25T12:36:02.000Z",
+      "summary": "",
       "tags": [
         "AI"
       ],
-      "engagementScore": 1208
+      "engagementScore": 66
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "feedSource": "Hacker News",
-      "source": "calif.io",
-      "score": 0.4975,
-      "publishedAt": "2026-12-24T21:42:31.000Z",
-      "summary": "A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.",
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4723,
+      "publishedAt": "2026-12-25T14:32:20.000Z",
+      "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat.\nThe article O",
       "tags": [
-        "AI"
+        "LLM"
       ],
-      "engagementScore": 307
+      "engagementScore": 0
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4896,
-      "publishedAt": "2026-12-24T16:13:17.000Z",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4515,
+      "publishedAt": "2026-12-25T10:15:53.000Z",
+      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way fr",
       "tags": [
-        "Agents"
+        "Agents",
+        "Research",
+        "Vision"
       ],
       "engagementScore": 0
     },
@@ -347,7 +509,7 @@
       "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4884,
+      "score": 0.447,
       "publishedAt": "2026-12-25T09:20:41.000Z",
       "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.",
       "tags": [
@@ -356,25 +518,24 @@
       "engagementScore": 0
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "feedSource": "Hacker News",
-      "source": "status.zerotier.com",
-      "score": 0.4855,
-      "publishedAt": "2026-12-25T02:49:27.000Z",
-      "summary": "On December 21, 2026, we detected unauthorized access to ZeroTier systems. We launched an immediate investigation and moved quickly to re-secure our environment. Our preliminary findings are that there was unauthorized access between December 18 and December 22, 2026. The unauthorized access include",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.4442,
+      "publishedAt": "2026-12-24T16:13:17.000Z",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
       "tags": [
-        "Research",
-        "Industry"
+        "Agents"
       ],
-      "engagementScore": 111
+      "engagementScore": 0
     },
     {
       "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
       "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4818,
+      "score": 0.4405,
       "publishedAt": "2026-12-25T08:00:10.000Z",
       "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information.\nThe a",
       "tags": [
@@ -385,24 +546,11 @@
       "engagementScore": 0
     },
     {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "feedSource": "Hacker News",
-      "source": "archive.org",
-      "score": 0.4801,
-      "publishedAt": "2026-12-25T04:43:34.000Z",
-      "summary": "",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 74
-    },
-    {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.4731,
+      "score": 0.4276,
       "publishedAt": "2026-12-24T13:08:03.000Z",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
       "tags": [
@@ -412,173 +560,15 @@
       "engagementScore": 0
     },
     {
-      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4644,
-      "publishedAt": "2026-12-24T11:30:00.000Z",
-      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4619,
-      "publishedAt": "2026-12-24T11:02:00.000Z",
-      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4617,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "tags": [
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4617,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4609,
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
-      "tags": [
-        "LLM",
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "url": "https://www.wired.com/review/klh-audio-model-four/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4604,
-      "publishedAt": "2026-12-24T10:45:00.000Z",
-      "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-      "url": "https://www.wired.com/review/pebble-index-01/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.459,
-      "publishedAt": "2026-12-24T10:30:00.000Z",
-      "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-      "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4564,
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
-      "tags": [
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
       "title": "Bringing real-time security oversight to AI agents",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "feedSource": "DeepMind",
       "source": "deepmind.google",
-      "score": 0.4497,
+      "score": 0.4222,
       "publishedAt": "2026-12-22T14:02:46.000Z",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tags": [
         "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.4467,
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.4467,
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
-      "tags": [
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.4467,
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
-      "tags": [
-        "Vision",
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.4243,
-      "publishedAt": "2026-12-23T13:10:00.000Z",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
-      "tags": [
-        "Research"
       ],
       "engagementScore": 0
     },
@@ -589,9 +579,10 @@
       "source": "deepmind.google",
       "score": 0.4222,
       "publishedAt": "2026-12-16T20:03:38.000Z",
-      "summary": "",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
       "tags": [
-        "LLM"
+        "LLM",
+        "Vision"
       ],
       "engagementScore": 0
     },
@@ -675,13 +666,26 @@
       "engagementScore": 0
     },
     {
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.4058,
-      "publishedAt": "2026-12-23T10:00:00.000Z",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a po",
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4189,
+      "publishedAt": "2026-12-24T11:30:00.000Z",
+      "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
+      "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4164,
+      "publishedAt": "2026-12-24T11:02:00.000Z",
+      "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
       "tags": [
         "AI"
       ],
