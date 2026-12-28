@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:45:54.099Z",
+  "updatedAt": "2026-12-28T10:59:40.368Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,82 +8,137 @@
   ],
   "items": [
     {
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.8942,
+      "publishedAt": "2026-12-28T01:49:16.000Z",
+      "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove",
+      "tags": [
+        "LLM",
+        "Research",
+        "Open Source"
+      ],
+      "engagementScore": 120
+    },
+    {
       "title": "Dedicated Cryptanalysis Safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "feedSource": "Hacker News",
       "source": "deepmind.google",
-      "score": 0.9067,
+      "score": 0.84,
       "publishedAt": "2026-12-27T15:01:07.000Z",
-      "summary": "",
+      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
       "tags": [
         "LLM"
       ],
-      "engagementScore": 166
+      "engagementScore": 176
     },
     {
       "title": "Google DeepMind: From AGI to ASI",
       "url": "https://arxiv.org/abs/2606.12683",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.78,
+      "score": 0.7202,
       "publishedAt": "2026-12-27T14:48:28.000Z",
-      "summary": "",
+      "summary": "Over the last decade, building human-level artificial general intelligence has moved from far-fetched speculation to being a concrete next-decade target for many of the largest AI organizations. Achieving this goal would have profound and far-reaching impacts on human society, which raises many comp",
       "tags": [
         "AI"
       ],
-      "engagementScore": 14
+      "engagementScore": 17
+    },
+    {
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6801,
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.6801,
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5821,
+      "publishedAt": "2026-12-28T10:30:00.000Z",
+      "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Best Cheap Phone Plans for Calling on a Budget",
+      "url": "https://www.wired.com/story/best-cheap-phone-plans/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5808,
+      "publishedAt": "2026-12-28T10:15:00.000Z",
+      "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&amp;T, Verizon, US Mobile, and more.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5794,
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "feedSource": "Hacker News",
+      "source": "twitter.com",
+      "score": 0.5745,
+      "publishedAt": "2026-12-28T02:32:15.000Z",
+      "summary": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.",
+      "tags": [
+        "LLM",
+        "Safety"
+      ],
+      "engagementScore": 1537
     },
     {
       "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
       "url": "https://arxiv.org/abs/1507.05724",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.5997,
+      "score": 0.5318,
       "publishedAt": "2026-12-25T22:33:15.000Z",
       "summary": "We present HORNET, a system that enables high-speed end-to-end anonymous channels by leveraging next generation network architectures. HORNET is designed as a low-latency onion routing system that operates at the network layer thus enabling a wide range of applications. Our system uses only symmetri",
       "tags": [
         "RAG"
       ],
-      "engagementScore": 89
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "feedSource": "Hacker News",
-      "source": "sciencedaily.com",
-      "score": 0.5209,
-      "publishedAt": "2026-12-27T18:46:34.000Z",
-      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
-      "tags": [
-        "Dev Tools"
-      ],
-      "engagementScore": 251
-    },
-    {
-      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5165,
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5138,
-      "publishedAt": "2026-12-27T11:30:00.000Z",
-      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-      "tags": [
-        "Research"
-      ],
-      "engagementScore": 0
+      "engagementScore": 92
     },
     {
       "title": "Animating worlds",
@@ -196,11 +251,103 @@
       "engagementScore": 0
     },
     {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "feedSource": "Hacker News",
+      "source": "twitter.com",
+      "score": 0.5117,
+      "publishedAt": "2026-12-27T23:05:55.000Z",
+      "summary": "",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 431
+    },
+    {
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4887,
+      "publishedAt": "2026-12-28T10:24:36.000Z",
+      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially",
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "feedSource": "Hacker News",
+      "source": "sciencedaily.com",
+      "score": 0.4863,
+      "publishedAt": "2026-12-27T18:46:34.000Z",
+      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 382
+    },
+    {
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "feedSource": "Hacker News",
+      "source": "epbarger.github.io",
+      "score": 0.4851,
+      "publishedAt": "2026-12-28T04:39:26.000Z",
+      "summary": "I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound…",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 98
+    },
+    {
+      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4819,
+      "publishedAt": "2026-12-28T09:00:37.000Z",
+      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act,",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+      "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4618,
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.4591,
+      "publishedAt": "2026-12-27T11:30:00.000Z",
+      "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "tags": [
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
       "url": "https://www.wired.com/story/best-air-quality-monitors/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5116,
+      "score": 0.4569,
       "publishedAt": "2026-12-27T11:05:00.000Z",
       "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
       "tags": [
@@ -213,7 +360,7 @@
       "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5111,
+      "score": 0.4564,
       "publishedAt": "2026-12-27T11:00:00.000Z",
       "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
       "tags": [
@@ -226,158 +373,11 @@
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5111,
+      "score": 0.4564,
       "publishedAt": "2026-12-27T11:00:00.000Z",
       "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
       "tags": [
         "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "feedSource": "Hacker News",
-      "source": "ft.com",
-      "score": 0.5091,
-      "publishedAt": "2026-12-27T19:28:49.000Z",
-      "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 165
-    },
-    {
-      "title": "Climate Change Is Coming for Your Cup of Coffee",
-      "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5085,
-      "publishedAt": "2026-12-27T10:30:00.000Z",
-      "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5085,
-      "publishedAt": "2026-12-27T10:30:00.000Z",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "feedSource": "Hacker News",
-      "source": "epoch.ai",
-      "score": 0.5066,
-      "publishedAt": "2026-12-27T13:29:24.000Z",
-      "summary": "Nvidia’s AI chips used an estimated 6–9% of the world’s extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 344
-    },
-    {
-      "title": "AT&amp;T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-      "url": "https://www.wired.com/story/att-vs-verizon/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.5058,
-      "publishedAt": "2026-12-27T10:00:00.000Z",
-      "summary": "AT&amp;T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "feedSource": "Hacker News",
-      "source": "nippon.com",
-      "score": 0.4999,
-      "publishedAt": "2026-12-27T09:16:39.000Z",
-      "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 503
-    },
-    {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "feedSource": "Hacker News",
-      "source": "events.ccc.de",
-      "score": 0.4977,
-      "publishedAt": "2026-12-27T15:05:27.000Z",
-      "summary": "Assemblies, Events, Projects, Wiki and Exchanges.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 217
-    },
-    {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4615,
-      "publishedAt": "2026-12-27T18:35:03.000Z",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resi",
-      "tags": [
-        "LLM",
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don&#039;t",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4449,
-      "publishedAt": "2026-12-27T15:09:44.000Z",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they ofte",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "&quot;Poisonless Poisoning&quot; lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4408,
-      "publishedAt": "2026-12-27T14:19:17.000Z",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoo",
-      "tags": [
-        "LLM",
-        "Research",
-        "ML Infra"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4235,
-      "publishedAt": "2026-12-27T10:45:24.000Z",
-      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI.\nT",
-      "tags": [
-        "LLM"
       ],
       "engagementScore": 0
     },
@@ -440,7 +440,7 @@
       "source": "deepmind.google",
       "score": 0.4222,
       "publishedAt": "2026-12-15T17:53:30.000Z",
-      "summary": "",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "tags": [
         "LLM",
         "Research"
@@ -454,11 +454,9 @@
       "source": "deepmind.google",
       "score": 0.4222,
       "publishedAt": "2026-12-15T09:55:26.000Z",
-      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "summary": "",
       "tags": [
-        "LLM",
-        "Vision",
-        "Dev Tools"
+        "LLM"
       ],
       "engagementScore": 0
     },
@@ -491,11 +489,67 @@
       "engagementScore": 0
     },
     {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4118,
+      "publishedAt": "2026-12-27T18:35:03.000Z",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resi",
+      "tags": [
+        "LLM",
+        "Safety"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don&#039;t",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.3952,
+      "publishedAt": "2026-12-27T15:09:44.000Z",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they ofte",
+      "tags": [
+        "LLM",
+        "Research"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "&quot;Poisonless Poisoning&quot; lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.3911,
+      "publishedAt": "2026-12-27T14:19:17.000Z",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoo",
+      "tags": [
+        "LLM",
+        "Research",
+        "ML Infra"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.3738,
+      "publishedAt": "2026-12-27T10:45:24.000Z",
+      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI.\nT",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Tencent&#039;s Hy World 3 turns text or images into editable 3D worlds",
       "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4193,
+      "score": 0.3696,
       "publishedAt": "2026-12-27T09:54:10.000Z",
       "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard f",
       "tags": [
@@ -510,27 +564,11 @@
       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4191,
+      "score": 0.3693,
       "publishedAt": "2026-12-27T09:50:42.000Z",
       "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and any",
       "tags": [
         "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Anthropic&#039;s internal &quot;Model 7&quot; can solve complex problems without showing its work",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3478,
-      "publishedAt": "2026-12-26T19:10:36.000Z",
-      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through abou",
-      "tags": [
-        "LLM",
-        "Research",
-        "Open Source",
         "Dev Tools"
       ],
       "engagementScore": 0
@@ -609,9 +647,8 @@
       "source": "huggingface.co",
       "score": 0.3401,
       "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "summary": "",
       "tags": [
-        "Open Source",
         "Industry"
       ],
       "engagementScore": 0
@@ -639,46 +676,6 @@
       "summary": "A Blog post by Hugging Face on Hugging Face",
       "tags": [
         "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3347,
-      "publishedAt": "2026-12-26T02:00:37.000Z",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Don&#039;t push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3207,
-      "publishedAt": "2026-12-26T13:36:24.000Z",
-      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "feedSource": "MIT Tech Review",
-      "source": "technologyreview.com",
-      "score": 0.3198,
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
-      "tags": [
-        "AI"
       ],
       "engagementScore": 0
     }
