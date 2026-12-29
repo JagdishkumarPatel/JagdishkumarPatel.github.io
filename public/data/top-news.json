@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:00:20.564Z",
+  "updatedAt": "2026-12-29T23:15:43.957Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -8,11 +8,24 @@
   ],
   "items": [
     {
+      "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.8886,
+      "publishedAt": "2026-12-29T18:48:53.000Z",
+      "summary": "Planetary magnetic fields shape atmospheric escape, mediate interactions with stellar winds, and encode information about planetary interiors, yet they have not been directly measured for planets beyond the Solar System. A direct observable signature is auroral radio emission produced by the electro",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 57
+    },
+    {
       "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
       "url": "https://arxiv.org/abs/2612.41482",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41482v1 Announce Type: new \nAbstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full leng",
       "tags": [
@@ -28,7 +41,7 @@
       "url": "https://arxiv.org/abs/2612.41516",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41516v1 Announce Type: new \nAbstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from",
       "tags": [
@@ -41,7 +54,7 @@
       "url": "https://arxiv.org/abs/2612.41536",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41536v1 Announce Type: new \nAbstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) &gt;= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the fir",
       "tags": [
@@ -54,7 +67,7 @@
       "url": "https://arxiv.org/abs/2612.41541",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41541v1 Announce Type: new \nAbstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. Howeve",
       "tags": [
@@ -67,7 +80,7 @@
       "url": "https://arxiv.org/abs/2612.41563",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41563v1 Announce Type: new \nAbstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored.\n  Objective: To develop and evalu",
       "tags": [
@@ -81,7 +94,7 @@
       "url": "https://arxiv.org/abs/2612.41599",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41599v1 Announce Type: new \nAbstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation l",
       "tags": [
@@ -94,7 +107,7 @@
       "url": "https://arxiv.org/abs/2612.41603",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41603v1 Announce Type: new \nAbstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-o",
       "tags": [
@@ -108,7 +121,7 @@
       "url": "https://arxiv.org/abs/2612.41617",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.8305,
+      "score": 0.7879,
       "publishedAt": "2026-12-29T05:00:00.000Z",
       "summary": "arXiv:2612.41617v1 Announce Type: new \nAbstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverage",
       "tags": [
@@ -118,38 +131,83 @@
       "engagementScore": 0
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "feedSource": "Hacker News",
       "source": "blog.google",
-      "score": 0.7835,
+      "score": 0.7794,
       "publishedAt": "2026-12-29T14:16:35.000Z",
       "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here’s what we know.",
       "tags": [
-        "LLM",
-        "Dev Tools"
+        "AI"
       ],
-      "engagementScore": 682
+      "engagementScore": 1438
     },
     {
       "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
       "url": "https://arxiv.org/abs/2612.32252",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.7063,
+      "score": 0.6641,
       "publishedAt": "2026-12-28T01:49:16.000Z",
-      "summary": "",
+      "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove",
       "tags": [
-        "Research"
+        "LLM",
+        "Research",
+        "Open Source"
       ],
-      "engagementScore": 166
+      "engagementScore": 167
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "feedSource": "Google AI",
+      "source": "blog.google",
+      "score": 0.6377,
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"&gt;A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "tags": [
+        "LLM",
+        "RAG",
+        "Vision",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "feedSource": "Google AI",
+      "source": "blog.google",
+      "score": 0.6377,
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\"&gt;Here are Google’s latest AI updates from December 2026",
+      "tags": [
+        "RAG",
+        "Vision",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "feedSource": "Hacker News",
+      "source": "theverge.com",
+      "score": 0.6206,
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "summary": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 621
     },
     {
       "title": "How will we know when we&#8217;ve found life beyond Earth?",
       "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.645,
+      "score": 0.6085,
       "publishedAt": "2026-12-29T10:00:00.000Z",
       "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
       "tags": [
@@ -162,7 +220,7 @@
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.645,
+      "score": 0.6085,
       "publishedAt": "2026-12-29T10:00:00.000Z",
       "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco",
       "tags": [
@@ -171,37 +229,53 @@
       "engagementScore": 0
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "feedSource": "Hacker News",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.6368,
-      "publishedAt": "2026-12-29T11:12:53.000Z",
-      "summary": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.",
+      "score": 0.5836,
+      "publishedAt": "2026-12-29T23:02:50.000Z",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such",
       "tags": [
-        "LLM"
-      ],
-      "engagementScore": 402
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "feedSource": "DeepMind",
-      "source": "deepmind.google",
-      "score": 0.5708,
-      "publishedAt": "2026-12-27T14:50:31.000Z",
-      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
-      "tags": [
-        "LLM"
+        "Research",
+        "Industry"
       ],
       "engagementScore": 0
+    },
+    {
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "feedSource": "Hacker News",
+      "source": "osano.ai",
+      "score": 0.5577,
+      "publishedAt": "2026-12-29T18:35:08.000Z",
+      "summary": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It’s time to #declaude",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 582
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "feedSource": "Hacker News",
+      "source": "twitter.com",
+      "score": 0.5523,
+      "publishedAt": "2026-12-29T14:26:54.000Z",
+      "summary": "I’m starting to feel like I need a lawyer present when talking to Claude. Anything you say can and will be used against you. Last night I asked Claude to download one of my own YouTube videos so I could study the transcript and structure for a new video I’m working on. For context, I like to turn my",
+      "tags": [
+        "LLM",
+        "Research",
+        "Vision"
+      ],
+      "engagementScore": 874
     },
     {
       "title": "A guide to Congress’ big plans for Big Tech",
       "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.5703,
+      "score": 0.5368,
       "publishedAt": "2026-12-29T14:17:59.000Z",
       "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data center",
       "tags": [
@@ -214,7 +288,7 @@
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "feedSource": "The Verge",
       "source": "theverge.com",
-      "score": 0.5699,
+      "score": 0.5365,
       "publishedAt": "2026-12-29T14:14:03.000Z",
       "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
       "tags": [
@@ -223,11 +297,53 @@
       "engagementScore": 0
     },
     {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "feedSource": "Hacker News",
+      "source": "github.com",
+      "score": 0.5314,
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) - simeronAI/marlin",
+      "tags": [
+        "LLM",
+        "Research",
+        "ML Infra"
+      ],
+      "engagementScore": 412
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "feedSource": "Hacker News",
+      "source": "notebookcheck.net",
+      "score": 0.5297,
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "summary": "Sony has updated the PlayStation Privacy Policy to say it may use players’ personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.",
+      "tags": [
+        "Safety",
+        "ML Infra"
+      ],
+      "engagementScore": 683
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.5282,
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
       "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.558,
+      "score": 0.5245,
       "publishedAt": "2026-12-29T12:00:00.000Z",
       "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
       "tags": [
@@ -240,7 +356,7 @@
       "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.558,
+      "score": 0.5245,
       "publishedAt": "2026-12-29T12:00:00.000Z",
       "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
       "tags": [
@@ -253,7 +369,7 @@
       "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5553,
+      "score": 0.5218,
       "publishedAt": "2026-12-29T11:30:00.000Z",
       "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
       "tags": [
@@ -266,7 +382,7 @@
       "url": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5527,
+      "score": 0.5193,
       "publishedAt": "2026-12-29T11:01:00.000Z",
       "summary": "It’s part of System 0, the brand’s attempt to bring circular design and end-of-life support into its technical clothing.",
       "tags": [
@@ -279,7 +395,7 @@
       "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5526,
+      "score": 0.5192,
       "publishedAt": "2026-12-29T11:00:00.000Z",
       "summary": "More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.",
       "tags": [
@@ -292,7 +408,7 @@
       "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5526,
+      "score": 0.5192,
       "publishedAt": "2026-12-29T11:00:00.000Z",
       "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
       "tags": [
@@ -305,7 +421,7 @@
       "url": "https://www.wired.com/review/att-wireless/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.55,
+      "score": 0.5165,
       "publishedAt": "2026-12-29T10:30:00.000Z",
       "summary": "AT&amp;T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
       "tags": [
@@ -318,97 +434,13 @@
       "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
       "feedSource": "Wired",
       "source": "wired.com",
-      "score": 0.5473,
+      "score": 0.5138,
       "publishedAt": "2026-12-29T10:00:00.000Z",
       "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
       "tags": [
         "Agents"
       ],
       "engagementScore": 0
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "feedSource": "Hacker News",
-      "source": "notebookcheck.net",
-      "score": 0.5471,
-      "publishedAt": "2026-12-29T11:37:46.000Z",
-      "summary": "Sony has updated the PlayStation Privacy Policy to say it may use players’ personal information to train AI and machine learning models. The rules took effect in late September, yet many users were only emailed nearly three months later, and there is no dedicated way to opt out.",
-      "tags": [
-        "Safety",
-        "ML Infra"
-      ],
-      "engagementScore": 477
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "feedSource": "Hacker News",
-      "source": "twitter.com",
-      "score": 0.5467,
-      "publishedAt": "2026-12-29T14:26:54.000Z",
-      "summary": "I’m starting to feel like I need a lawyer present when talking to Claude. Anything you say can and will be used against you. Last night I asked Claude to download one of my own YouTube videos so I could study the transcript and structure for a new video I’m working on. For context, I like to turn my",
-      "tags": [
-        "LLM",
-        "Research",
-        "Vision"
-      ],
-      "engagementScore": 323
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "feedSource": "Google AI",
-      "source": "blog.google",
-      "score": 0.54,
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\"&gt;See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-      "tags": [
-        "RAG",
-        "Vision",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "feedSource": "Hacker News",
-      "source": "de-claude.net",
-      "score": 0.5254,
-      "publishedAt": "2026-12-28T20:36:07.000Z",
-      "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.",
-      "tags": [
-        "LLM",
-        "Research"
-      ],
-      "engagementScore": 1970
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "feedSource": "Hacker News",
-      "source": "support.claude.com",
-      "score": 0.5238,
-      "publishedAt": "2026-12-29T01:18:53.000Z",
-      "summary": "We’ve updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the inf",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 1002
-    },
-    {
-      "title": "Times the US military tried to shoot down the planet Venus",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "feedSource": "Hacker News",
-      "source": "news.txst.edu",
-      "score": 0.5147,
-      "publishedAt": "2026-12-29T10:54:19.000Z",
-      "summary": "Venus has sparked centuries of confusion—from Napoleon-era crowds to WWII defenses. TXST astronomer Donald Olson uncovers these cases in Sky & Telescope (May 2026).",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 215
     },
     {
       "title": "Animating worlds",
@@ -521,11 +553,42 @@
       "engagementScore": 0
     },
     {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "feedSource": "Google AI",
+      "source": "blog.google",
+      "score": 0.5035,
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\"&gt;See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "tags": [
+        "RAG",
+        "Vision",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4714,
+      "publishedAt": "2026-12-29T19:06:07.000Z",
+      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it.\nThe article Someone may have proved part of the &quot;",
+      "tags": [
+        "LLM",
+        "Research",
+        "Open Source",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "This invisible light could make indoor air safer",
       "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.505,
+      "score": 0.4685,
       "publishedAt": "2026-12-28T10:00:00.000Z",
       "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
       "tags": [
@@ -538,7 +601,7 @@
       "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.505,
+      "score": 0.4685,
       "publishedAt": "2026-12-28T10:00:00.000Z",
       "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
       "tags": [
@@ -547,11 +610,25 @@
       "engagementScore": 0
     },
     {
+      "title": "Hacker steals code from two of Google&#039;s Gemini AI models",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.464,
+      "publishedAt": "2026-12-29T17:35:23.000Z",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI co",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
       "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
       "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4771,
+      "score": 0.4467,
       "publishedAt": "2026-12-29T14:02:07.000Z",
       "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising strict",
       "tags": [
@@ -565,7 +642,7 @@
       "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4624,
+      "score": 0.432,
       "publishedAt": "2026-12-29T11:00:10.000Z",
       "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trill",
       "tags": [
@@ -579,7 +656,7 @@
       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4588,
+      "score": 0.4284,
       "publishedAt": "2026-12-29T10:16:13.000Z",
       "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40",
       "tags": [
@@ -596,7 +673,7 @@
       "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4577,
+      "score": 0.4272,
       "publishedAt": "2026-12-29T10:01:39.000Z",
       "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.\nThe article Amazon&#039;s Health AI points out potential security flaws in its own code appeared first",
       "tags": [
@@ -611,78 +688,12 @@
       "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
       "feedSource": "The Decoder",
       "source": "the-decoder.com",
-      "score": 0.4555,
+      "score": 0.4251,
       "publishedAt": "2026-12-29T09:35:14.000Z",
       "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to in",
       "tags": [
         "LLM",
         "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.454,
-      "publishedAt": "2026-12-28T16:33:04.000Z",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.4469,
-      "publishedAt": "2026-12-28T15:13:10.000Z",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "feedSource": "DeepMind",
-      "source": "deepmind.google",
-      "score": 0.4222,
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "tags": [
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "feedSource": "DeepMind",
-      "source": "deepmind.google",
-      "score": 0.4222,
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "tags": [
-        "LLM",
-        "Vision"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "feedSource": "DeepMind",
-      "source": "deepmind.google",
-      "score": 0.4222,
-      "publishedAt": "2026-12-16T16:00:35.000Z",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "tags": [
-        "LLM"
       ],
       "engagementScore": 0
     }
