@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:58:11.323Z",
+  "updatedAt": "2027-01-01T14:50:23.088Z",
   "sources": [
     "hackernews",
     "reddit",
@@ -12,7 +12,7 @@
       "url": "https://arxiv.org/abs/2612.49216",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabula",
       "tags": [
@@ -27,7 +27,7 @@
       "url": "https://arxiv.org/abs/2612.49247",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the",
       "tags": [
@@ -41,7 +41,7 @@
       "url": "https://arxiv.org/abs/2612.49257",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49257v1 Announce Type: new \nAbstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We d",
       "tags": [
@@ -55,7 +55,7 @@
       "url": "https://arxiv.org/abs/2612.49295",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four r",
       "tags": [
@@ -71,7 +71,7 @@
       "url": "https://arxiv.org/abs/2612.49305",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive act",
       "tags": [
@@ -85,7 +85,7 @@
       "url": "https://arxiv.org/abs/2612.49306",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be est",
       "tags": [
@@ -100,7 +100,7 @@
       "url": "https://arxiv.org/abs/2612.49312",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49312v1 Announce Type: new \nAbstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Confere",
       "tags": [
@@ -114,7 +114,7 @@
       "url": "https://arxiv.org/abs/2612.49335",
       "feedSource": "arXiv",
       "source": "arxiv.org",
-      "score": 0.9056,
+      "score": 0.8453,
       "publishedAt": "2027-01-01T05:00:00.000Z",
       "summary": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perple",
       "tags": [
@@ -127,98 +127,188 @@
       "engagementScore": 0
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://arxiv.org/abs/2612.05657",
       "feedSource": "Hacker News",
       "source": "arxiv.org",
-      "score": 0.673,
-      "publishedAt": "2026-12-30T07:55:12.000Z",
-      "summary": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai’s serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation “for free”.",
+      "score": 0.7457,
+      "publishedAt": "2027-01-01T09:10:40.000Z",
+      "summary": "Every coding agent runs a model inside a $\\mathit{harness}$, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate",
       "tags": [
+        "Agents",
+        "Research",
         "Dev Tools"
       ],
-      "engagementScore": 216
+      "engagementScore": 4
     },
     {
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.5694,
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the",
+      "score": 0.6577,
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#823",
       "tags": [
         "AI"
       ],
       "engagementScore": 0
     },
     {
-      "title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.5466,
-      "publishedAt": "2026-12-31T22:50:12.000Z",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "feedSource": "Hacker News",
+      "source": "arxiv.org",
+      "score": 0.6126,
+      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "summary": "",
       "tags": [
-        "Industry"
+        "AI"
+      ],
+      "engagementScore": 216
+    },
+    {
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5696,
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+      "tags": [
+        "AI"
       ],
       "engagementScore": 0
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "feedSource": "Hacker News",
-      "source": "mooth.ai",
-      "score": 0.5387,
-      "publishedAt": "2026-12-31T15:01:25.000Z",
-      "summary": "ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event.",
+      "title": "Best Humidifier for Home, Travel &amp; More (2026)",
+      "url": "https://www.wired.com/story/best-humidifiers/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5672,
+      "publishedAt": "2027-01-01T11:34:00.000Z",
+      "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
       "tags": [
-        "LLM",
-        "Dev Tools"
+        "AI"
       ],
-      "engagementScore": 1368
+      "engagementScore": 0
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "feedSource": "Hacker News",
-      "source": "river.ai",
-      "score": 0.5339,
-      "publishedAt": "2026-12-31T18:35:42.000Z",
-      "summary": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.",
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.565,
+      "publishedAt": "2027-01-01T11:09:00.000Z",
+      "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
       "tags": [
-        "ML Infra"
+        "AI"
       ],
-      "engagementScore": 742
+      "engagementScore": 0
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "The 17 Best EVs Coming in 2027",
+      "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5615,
+      "publishedAt": "2027-01-01T10:30:00.000Z",
+      "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "How to Start (and Keep) a Healthy Habit (2027)",
+      "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5589,
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
       "feedSource": "Hacker News",
       "source": "github.com",
-      "score": 0.5255,
-      "publishedAt": "2026-12-31T16:22:24.000Z",
-      "summary": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
+      "score": 0.5524,
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "summary": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git d…",
       "tags": [
-        "LLM",
-        "Open Source"
+        "Dev Tools"
       ],
-      "engagementScore": 792
+      "engagementScore": 733
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "feedSource": "Hacker News",
-      "source": "twitter.com",
-      "score": 0.5225,
-      "publishedAt": "2026-12-31T21:12:35.000Z",
-      "summary": "i have a daily job that analyses our slack for running jokes we can use in our marketing videos ran this prompt it turns out opus was refusing to store any jokes about dario or anthropic",
+      "title": "30% Off Canon Promo Codes | January 2026",
+      "url": "https://www.wired.com/story/canon-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5375,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
       "tags": [
-        "LLM",
-        "Vision"
+        "Dev Tools"
       ],
-      "engagementScore": 381
+      "engagementScore": 0
+    },
+    {
+      "title": "Columbia Promo Codes: 15% Off | January 2027",
+      "url": "https://www.wired.com/story/columbia-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5375,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Peacock Promo Codes: 40% Off January 2027",
+      "url": "https://www.wired.com/story/peacock-promo-code/",
+      "feedSource": "Wired",
+      "source": "wired.com",
+      "score": 0.5375,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+      "tags": [
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "feedSource": "Hacker News",
+      "source": "charemza.name",
+      "score": 0.5308,
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "summary": "For years I’ve been tinkering with /etc/hosts needlessly",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 195
+    },
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "feedSource": "MIT Tech Review",
+      "source": "technologyreview.com",
+      "score": 0.5177,
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
     },
     {
       "title": "Animating worlds",
@@ -331,143 +421,215 @@
       "engagementScore": 0
     },
     {
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "url": "https://awfulaitools.com/blog",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
       "feedSource": "Hacker News",
-      "source": "awfulaitools.com",
-      "score": 0.5098,
-      "publishedAt": "2026-12-31T17:22:05.000Z",
-      "summary": "Austin Theriault / U.S. only / 31 December 2026",
+      "source": "river.ai",
+      "score": 0.4997,
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "summary": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.",
       "tags": [
-        "AI"
+        "ML Infra"
       ],
-      "engagementScore": 450
+      "engagementScore": 948
     },
     {
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "feedSource": "Hacker News",
-      "source": "broligarchy.substack.com",
-      "score": 0.5098,
-      "publishedAt": "2027-01-01T01:20:18.000Z",
-      "summary": "We’ve already had an AI catastrophe. It’s called social media. Our resolution for 2027 must be to change the frame.",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "feedSource": "The Verge",
+      "source": "theverge.com",
+      "score": 0.4992,
+      "publishedAt": "2026-12-31T22:50:12.000Z",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans",
       "tags": [
-        "AI"
+        "Industry"
       ],
-      "engagementScore": 154
+      "engagementScore": 0
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "feedSource": "Hacker News",
-      "source": "science.org",
-      "score": 0.4969,
-      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "source": "mooth.ai",
+      "score": 0.4972,
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "summary": "ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event.",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 1432
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "feedSource": "Hacker News",
+      "source": "github.com",
+      "score": 0.4881,
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "summary": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
+      "tags": [
+        "LLM",
+        "Open Source"
+      ],
+      "engagementScore": 928
+    },
+    {
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4846,
+      "publishedAt": "2027-01-01T13:23:51.000Z",
+      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.\nThe article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "feedSource": "Hacker News",
+      "source": "twitter.com",
+      "score": 0.4812,
+      "publishedAt": "2026-12-31T21:12:35.000Z",
+      "summary": "i have a daily job that analyses our slack for running jokes we can use in our marketing videos ran this prompt it turns out opus was refusing to store any jokes about dario or anthropic",
+      "tags": [
+        "LLM",
+        "Vision"
+      ],
+      "engagementScore": 401
+    },
+    {
+      "title": "OpenAI&#039;s desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4633,
+      "publishedAt": "2027-01-01T09:01:47.000Z",
+      "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, b",
+      "tags": [
+        "LLM",
+        "Dev Tools"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "feedSource": "The Decoder",
+      "source": "the-decoder.com",
+      "score": 0.4584,
+      "publishedAt": "2027-01-01T08:01:11.000Z",
+      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift.\nThe article Anthropic discloses a",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+      "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "tags": [
+        "Agents"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "tags": [
+        "LLM",
+        "Vision"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-16T16:00:35.000Z",
       "summary": "",
       "tags": [
+        "LLM"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "summary": "",
+      "tags": [
+        "AI"
+      ],
+      "engagementScore": 0
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "summary": "",
+      "tags": [
+        "LLM",
         "Research"
       ],
-      "engagementScore": 167
+      "engagementScore": 0
     },
     {
-      "title": "6 App Settings I Changed for a Better New Year",
-      "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4887,
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "summary": "",
       "tags": [
-        "AI"
+        "LLM"
       ],
       "engagementScore": 0
     },
     {
-      "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-      "url": "https://www.wired.com/story/best-air-purifiers/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.486,
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-      "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.486,
-      "publishedAt": "2026-12-31T11:30:00.000Z",
-      "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
-      "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4846,
-      "publishedAt": "2026-12-31T11:15:00.000Z",
-      "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
-      "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4833,
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
-      "tags": [
-        "RAG"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4833,
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4806,
-      "publishedAt": "2026-12-31T10:30:00.000Z",
-      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-      "tags": [
-        "Safety"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
-      "url": "https://www.wired.com/gallery/best-travel-cameras/",
-      "feedSource": "Wired",
-      "source": "wired.com",
-      "score": 0.4793,
-      "publishedAt": "2026-12-31T10:15:00.000Z",
-      "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "feedSource": "DeepMind",
+      "source": "deepmind.google",
+      "score": 0.4222,
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "tags": [
         "AI"
       ],
@@ -478,7 +640,7 @@
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "feedSource": "Hugging Face",
       "source": "huggingface.co",
-      "score": 0.454,
+      "score": 0.3979,
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
       "tags": [
@@ -492,7 +654,7 @@
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.4294,
+      "score": 0.3777,
       "publishedAt": "2026-12-30T10:00:00.000Z",
       "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
       "tags": [
@@ -505,7 +667,7 @@
       "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.4294,
+      "score": 0.3777,
       "publishedAt": "2026-12-30T10:00:00.000Z",
       "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable",
       "tags": [
@@ -518,174 +680,9 @@
       "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
       "feedSource": "MIT Tech Review",
       "source": "technologyreview.com",
-      "score": 0.4294,
+      "score": 0.3777,
       "publishedAt": "2026-12-30T10:00:00.000Z",
       "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4139,
-      "publishedAt": "2026-12-31T13:59:56.000Z",
-      "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a cr",
-      "tags": [
-        "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4116,
-      "publishedAt": "2026-12-31T13:31:12.000Z",
-      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises br",
-      "tags": [
-        "LLM",
-        "Research",
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its &quot;top priority&quot;",
-      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.4,
-      "publishedAt": "2026-12-31T11:07:55.000Z",
-      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead",
-      "tags": [
-        "LLM",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Washington&#039;s latest encryption warning names the algorithms companies should replace first",
-      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-      "feedSource": "The Decoder",
-      "source": "the-decoder.com",
-      "score": 0.3942,
-      "publishedAt": "2026-12-31T09:55:57.000Z",
-      "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. M",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3824,
-      "publishedAt": "2026-12-30T16:07:27.000Z",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
-      "tags": [
-        "LLM"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.3736,
-      "publishedAt": "2026-12-30T14:28:47.000Z",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
-      "tags": [
-        "LLM",
-        "Open Source",
-        "Dev Tools",
-        "Industry"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "feedSource": "The Verge",
-      "source": "theverge.com",
-      "score": 0.355,
-      "publishedAt": "2026-12-30T11:00:48.000Z",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
-      "tags": [
-        "AI"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-21T18:12:39.000Z",
-      "summary": "A Blog post by Liquid AI on Hugging Face",
-      "tags": [
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-21T17:08:49.000Z",
-      "summary": "",
-      "tags": [
-        "Agents"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "summary": "",
-      "tags": [
-        "Agents",
-        "Dev Tools"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "summary": "A Blog post by Ai2 on Hugging Face",
-      "tags": [
-        "LLM",
-        "Open Source"
-      ],
-      "engagementScore": 0
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "feedSource": "Hugging Face",
-      "source": "huggingface.co",
-      "score": 0.3401,
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "summary": "",
       "tags": [
         "AI"
       ],
